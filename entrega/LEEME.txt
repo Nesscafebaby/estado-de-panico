@@ -1,0 +1,24 @@
+﻿LOS SOPRANO — ESTADO DE PÁNICO
+
+Para jugar en Windows de 64 bits, extrae todo el ZIP y abre
+EstadoDePanico.exe. No necesitas instalar Python para usar el ejecutable.
+La ventana de consola se abre junto con el juego para permitir también
+los modos de verificación y simulación.
+
+Controles: pulsa el número de una opción o haz clic en su botón.
+Pulsa espacio o haz clic en el texto para mostrarlo completo.
+M activa o silencia el sonido. Escape permite salir.
+
+La portada reproduce un tema original. Para usar una pista WAV que tengas
+autorización de usar, guárdala como bienvenida.wav junto a EstadoDePanico.exe
+(o junto a juego.py si ejecutas desde el código).
+
+Código fuente: juego.py, sonido.py e historia*.py. Para ejecutarlo desde el código,
+usa Python 3.10 o posterior con Tkinter y ejecuta python juego.py.
+python juego.py --verificar revisa las reglas y exporta el mapa.
+python juego.py --simular 500 ejecuta 500 partidas de prueba.
+
+Abre diagrama_completo.html en tu navegador para ver el mapa sin internet.
+diagrama_completo.mmd contiene el mismo mapa en formato Mermaid.
+demostracion_y_explicacion.txt incluye dos partidas reproducibles y explica
+el uso de variables de estado, condicionales, match-case, funciones y ciclos.

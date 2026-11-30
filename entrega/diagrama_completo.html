@@ -1,0 +1,1021 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Los Soprano | Mapa de rutas</title>
+<style>
+body{margin:0;background:#151721;color:#f6eddf;font:16px system-ui}
+header{position:sticky;top:0;background:#242331;padding:14px 4%;border-bottom:1px solid #7f6956}
+h1{margin:0 0 8px;font-size:22px} input,button,select{font:inherit;margin:4px;padding:4px}
+svg{display:block;margin:16px auto} path.e{stroke:#b0a5bd;fill:none;opacity:.72;stroke-width:1.6}
+path.check{stroke:#eeb66e;stroke-dasharray:6 4} g rect{fill:#2b3753;stroke:#8798be}
+g.check rect{fill:#473322;stroke:#eeb66e} g.fin rect{fill:#682e3b;stroke:#e59caa}
+g:target rect{stroke:#ffd76a;stroke-width:4} text{fill:#fff;text-anchor:middle;font:15px system-ui}
+</style><header><h1>Los Soprano &middot; Mapa de rutas</h1>
+<form onsubmit="ir(this.nodo.value.trim());return false">
+<label>Nodo <input name="nodo" placeholder="Ej. pa1" size="12"></label><button>Buscar</button>
+<label>Cap&iacute;tulo <select onchange="ir(this.value)"><option value="">Ir al cap&iacute;tulo</option>
+<option value="intro">PRÓLOGO</option>
+<option value="t1a1">TEMPORADA 1</option>
+<option value="t2a1">TEMPORADA 2</option>
+<option value="t3a1">TEMPORADA 3</option>
+<option value="t4a1">TEMPORADA 4</option>
+<option value="t5a1">TEMPORADA 5</option>
+<option value="t6a1">TEMPORADA 6</option>
+<option value="ea1">EPÍLOGO</option>
+</select></label><span id="estado" role="status"></span></form>
+<div>326 nodos &middot; 312 decisiones &middot; 9 finales. L&iacute;neas punteadas: transiciones autom&aacute;ticas. Rojo: finales.</div>
+<details><summary>Finales por l?mites de medidores</summary>
+Calor FBI 100: prisi?n &middot; Familia 0: abandono &middot; Respeto 0: traici&oacute;n &middot; Paz mental 0: colapso.
+</details></header>
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="14440" role="img" aria-label="Mapa de rutas">
+<defs><marker id="flecha" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#c1afcc"/></marker></defs>
+<path class="e " d="M615.0 54 C615.0 75.5 615.0 75.5 615.0 96" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 129 C615.0 150.5 615.0 150.5 615.0 171" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 204 C615.0 225.5 517.5 225.5 517.5 246" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 204 C615.0 225.5 712.5 225.5 712.5 246" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 279 C517.5 300.5 517.5 300.5 517.5 321" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 279 C517.5 300.5 712.5 300.5 712.5 321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 279 C712.5 300.5 712.5 300.5 712.5 321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 279 C712.5 338.0 615.0 338.0 615.0 396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 354 C517.5 375.5 615.0 375.5 615.0 396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 354 C517.5 413.0 517.5 413.0 517.5 471" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 354 C712.5 413.0 517.5 413.0 517.5 471" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 354 C712.5 413.0 712.5 413.0 712.5 471" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 429 C615.0 450.5 517.5 450.5 517.5 471" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 429 C615.0 450.5 712.5 450.5 712.5 471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 504 C517.5 525.5 615.0 525.5 615.0 546" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 504 C517.5 525.5 615.0 525.5 615.0 546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 504 C712.5 525.5 615.0 525.5 615.0 546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 504 C712.5 525.5 615.0 525.5 615.0 546" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 579 C615.0 600.5 517.5 600.5 517.5 621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 579 C615.0 600.5 712.5 600.5 712.5 621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 579 C615.0 638.0 517.5 638.0 517.5 696" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 654 C517.5 675.5 517.5 675.5 517.5 696" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 654 C517.5 675.5 712.5 675.5 712.5 696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 654 C712.5 675.5 712.5 675.5 712.5 696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 654 C712.5 713.0 615.0 713.0 615.0 771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 729 C517.5 750.5 615.0 750.5 615.0 771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 729 C517.5 788.0 517.5 788.0 517.5 846" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 729 C712.5 788.0 517.5 788.0 517.5 846" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 729 C712.5 788.0 712.5 788.0 712.5 846" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 804 C615.0 825.5 517.5 825.5 517.5 846" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 804 C615.0 825.5 712.5 825.5 712.5 846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 879 C517.5 900.5 615.0 900.5 615.0 921" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 879 C517.5 900.5 615.0 900.5 615.0 921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 879 C712.5 900.5 615.0 900.5 615.0 921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 879 C712.5 900.5 615.0 900.5 615.0 921" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 954 C615.0 975.5 517.5 975.5 517.5 996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 954 C615.0 975.5 712.5 975.5 712.5 996" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1029 C517.5 1050.5 517.5 1050.5 517.5 1071" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1029 C517.5 1050.5 712.5 1050.5 712.5 1071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1029 C712.5 1050.5 712.5 1050.5 712.5 1071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1029 C712.5 1088.0 615.0 1088.0 615.0 1146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1104 C517.5 1125.5 615.0 1125.5 615.0 1146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1104 C517.5 1163.0 517.5 1163.0 517.5 1221" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1104 C712.5 1163.0 517.5 1163.0 517.5 1221" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1104 C712.5 1163.0 712.5 1163.0 712.5 1221" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1179 C615.0 1200.5 517.5 1200.5 517.5 1221" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1179 C615.0 1200.5 712.5 1200.5 712.5 1221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1254 C517.5 1275.5 615.0 1275.5 615.0 1296" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1254 C517.5 1275.5 615.0 1275.5 615.0 1296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1254 C712.5 1275.5 615.0 1275.5 615.0 1296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1254 C712.5 1275.5 615.0 1275.5 615.0 1296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1254 C712.5 1275.5 615.0 1275.5 615.0 1296" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1329 C615.0 1350.5 517.5 1350.5 517.5 1371" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1329 C615.0 1350.5 712.5 1350.5 712.5 1371" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1404 C517.5 1425.5 517.5 1425.5 517.5 1446" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1404 C517.5 1425.5 712.5 1425.5 712.5 1446" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1404 C712.5 1425.5 712.5 1425.5 712.5 1446" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1404 C712.5 1463.0 615.0 1463.0 615.0 1521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1479 C517.5 1500.5 615.0 1500.5 615.0 1521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1479 C517.5 1538.0 517.5 1538.0 517.5 1596" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1479 C712.5 1538.0 517.5 1538.0 517.5 1596" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1479 C712.5 1538.0 712.5 1538.0 712.5 1596" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1554 C615.0 1575.5 517.5 1575.5 517.5 1596" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1554 C615.0 1575.5 712.5 1575.5 712.5 1596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1629 C517.5 1650.5 615.0 1650.5 615.0 1671" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1629 C517.5 1650.5 615.0 1650.5 615.0 1671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1629 C712.5 1650.5 615.0 1650.5 615.0 1671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1629 C712.5 1650.5 615.0 1650.5 615.0 1671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1629 C712.5 1650.5 615.0 1650.5 615.0 1671" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1704 C615.0 1725.5 517.5 1725.5 517.5 1746" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1704 C615.0 1725.5 712.5 1725.5 712.5 1746" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1779 C517.5 1800.5 517.5 1800.5 517.5 1821" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1779 C517.5 1800.5 712.5 1800.5 712.5 1821" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1779 C712.5 1800.5 712.5 1800.5 712.5 1821" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1779 C712.5 1838.0 615.0 1838.0 615.0 1896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1854 C517.5 1875.5 615.0 1875.5 615.0 1896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 1854 C517.5 1913.0 517.5 1913.0 517.5 1971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1854 C712.5 1913.0 517.5 1913.0 517.5 1971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 1854 C712.5 1913.0 712.5 1913.0 712.5 1971" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1929 C615.0 1950.5 517.5 1950.5 517.5 1971" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 1929 C615.0 1950.5 712.5 1950.5 712.5 1971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2004 C517.5 2025.5 615.0 2025.5 615.0 2046" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2004 C517.5 2025.5 615.0 2025.5 615.0 2046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2004 C712.5 2025.5 615.0 2025.5 615.0 2046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2004 C712.5 2025.5 615.0 2025.5 615.0 2046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2004 C712.5 2025.5 615.0 2025.5 615.0 2046" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2079 C615.0 2100.5 517.5 2100.5 517.5 2121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2079 C615.0 2100.5 712.5 2100.5 712.5 2121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2154 C517.5 2175.5 517.5 2175.5 517.5 2196" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2154 C517.5 2175.5 712.5 2175.5 712.5 2196" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2154 C712.5 2175.5 712.5 2175.5 712.5 2196" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2154 C712.5 2213.0 615.0 2213.0 615.0 2271" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2229 C517.5 2250.5 615.0 2250.5 615.0 2271" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2229 C517.5 2288.0 517.5 2288.0 517.5 2346" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2229 C712.5 2288.0 517.5 2288.0 517.5 2346" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2229 C712.5 2288.0 712.5 2288.0 712.5 2346" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2304 C615.0 2325.5 517.5 2325.5 517.5 2346" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2304 C615.0 2325.5 712.5 2325.5 712.5 2346" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2379 C517.5 2400.5 615.0 2400.5 615.0 2421" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2379 C517.5 2400.5 615.0 2400.5 615.0 2421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2379 C712.5 2400.5 615.0 2400.5 615.0 2421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2379 C712.5 2400.5 615.0 2400.5 615.0 2421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2379 C712.5 2400.5 615.0 2400.5 615.0 2421" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2454 C615.0 2475.5 517.5 2475.5 517.5 2496" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2454 C615.0 2475.5 712.5 2475.5 712.5 2496" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2454 C615.0 2513.0 517.5 2513.0 517.5 2571" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2529 C517.5 2550.5 517.5 2550.5 517.5 2571" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2529 C517.5 2550.5 712.5 2550.5 712.5 2571" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2529 C712.5 2550.5 712.5 2550.5 712.5 2571" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2529 C712.5 2588.0 615.0 2588.0 615.0 2646" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2604 C517.5 2625.5 615.0 2625.5 615.0 2646" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2604 C517.5 2663.0 517.5 2663.0 517.5 2721" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2604 C712.5 2663.0 517.5 2663.0 517.5 2721" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2604 C712.5 2663.0 712.5 2663.0 712.5 2721" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2679 C615.0 2700.5 517.5 2700.5 517.5 2721" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2679 C615.0 2700.5 712.5 2700.5 712.5 2721" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2754 C517.5 2775.5 615.0 2775.5 615.0 2796" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2754 C517.5 2775.5 615.0 2775.5 615.0 2796" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2754 C712.5 2775.5 615.0 2775.5 615.0 2796" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2754 C712.5 2775.5 615.0 2775.5 615.0 2796" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2829 C615.0 2850.5 517.5 2850.5 517.5 2871" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2829 C615.0 2850.5 712.5 2850.5 712.5 2871" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 2829 C615.0 2888.0 517.5 2888.0 517.5 2946" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2904 C517.5 2925.5 517.5 2925.5 517.5 2946" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2904 C517.5 2925.5 712.5 2925.5 712.5 2946" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2904 C712.5 2925.5 712.5 2925.5 712.5 2946" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2904 C712.5 2963.0 615.0 2963.0 615.0 3021" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2979 C517.5 3000.5 615.0 3000.5 615.0 3021" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 2979 C517.5 3038.0 517.5 3038.0 517.5 3096" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2979 C712.5 3038.0 517.5 3038.0 517.5 3096" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 2979 C712.5 3038.0 712.5 3038.0 712.5 3096" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3054 C615.0 3075.5 517.5 3075.5 517.5 3096" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3054 C615.0 3075.5 712.5 3075.5 712.5 3096" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3129 C517.5 3150.5 615.0 3150.5 615.0 3171" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3129 C517.5 3150.5 615.0 3150.5 615.0 3171" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3129 C712.5 3150.5 615.0 3150.5 615.0 3171" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3129 C712.5 3150.5 615.0 3150.5 615.0 3171" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3204 C615.0 3225.5 517.5 3225.5 517.5 3246" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3204 C615.0 3225.5 712.5 3225.5 712.5 3246" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3279 C517.5 3300.5 517.5 3300.5 517.5 3321" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3279 C517.5 3300.5 712.5 3300.5 712.5 3321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3279 C712.5 3300.5 712.5 3300.5 712.5 3321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3279 C712.5 3338.0 615.0 3338.0 615.0 3396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3354 C517.5 3375.5 615.0 3375.5 615.0 3396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3354 C517.5 3413.0 517.5 3413.0 517.5 3471" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3354 C712.5 3413.0 517.5 3413.0 517.5 3471" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3354 C712.5 3413.0 712.5 3413.0 712.5 3471" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3429 C615.0 3450.5 517.5 3450.5 517.5 3471" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3429 C615.0 3450.5 712.5 3450.5 712.5 3471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3504 C517.5 3525.5 615.0 3525.5 615.0 3546" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3504 C517.5 3525.5 615.0 3525.5 615.0 3546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3504 C712.5 3525.5 615.0 3525.5 615.0 3546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3504 C712.5 3525.5 615.0 3525.5 615.0 3546" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3579 C615.0 3600.5 517.5 3600.5 517.5 3621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3579 C615.0 3600.5 712.5 3600.5 712.5 3621" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3654 C517.5 3675.5 517.5 3675.5 517.5 3696" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3654 C517.5 3675.5 712.5 3675.5 712.5 3696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3654 C712.5 3675.5 712.5 3675.5 712.5 3696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3654 C712.5 3713.0 615.0 3713.0 615.0 3771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3729 C517.5 3750.5 615.0 3750.5 615.0 3771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3729 C517.5 3788.0 517.5 3788.0 517.5 3846" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3729 C712.5 3788.0 517.5 3788.0 517.5 3846" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3729 C712.5 3788.0 712.5 3788.0 712.5 3846" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3804 C615.0 3825.5 517.5 3825.5 517.5 3846" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3804 C615.0 3825.5 712.5 3825.5 712.5 3846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3879 C517.5 3900.5 615.0 3900.5 615.0 3921" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 3879 C517.5 3900.5 615.0 3900.5 615.0 3921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3879 C712.5 3900.5 615.0 3900.5 615.0 3921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3879 C712.5 3900.5 615.0 3900.5 615.0 3921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 3879 C712.5 3900.5 615.0 3900.5 615.0 3921" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3954 C615.0 3975.5 517.5 3975.5 517.5 3996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3954 C615.0 3975.5 712.5 3975.5 712.5 3996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 3954 C615.0 4013.0 517.5 4013.0 517.5 4071" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4029 C517.5 4050.5 517.5 4050.5 517.5 4071" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4029 C517.5 4050.5 712.5 4050.5 712.5 4071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4029 C712.5 4050.5 712.5 4050.5 712.5 4071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4029 C712.5 4088.0 615.0 4088.0 615.0 4146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4104 C517.5 4125.5 615.0 4125.5 615.0 4146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4104 C517.5 4163.0 517.5 4163.0 517.5 4221" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4104 C712.5 4163.0 517.5 4163.0 517.5 4221" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4104 C712.5 4163.0 712.5 4163.0 712.5 4221" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 4179 C615.0 4200.5 517.5 4200.5 517.5 4221" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 4179 C615.0 4200.5 712.5 4200.5 712.5 4221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4254 C517.5 4275.5 615.0 4275.5 615.0 4296" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4254 C517.5 4275.5 615.0 4275.5 615.0 4296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4254 C712.5 4275.5 615.0 4275.5 615.0 4296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4254 C712.5 4275.5 615.0 4275.5 615.0 4296" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 4329 C615.0 4350.5 517.5 4350.5 517.5 4371" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 4329 C615.0 4350.5 712.5 4350.5 712.5 4371" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4404 C517.5 4425.5 517.5 4425.5 517.5 4446" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4404 C517.5 4425.5 712.5 4425.5 712.5 4446" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4404 C712.5 4425.5 712.5 4425.5 712.5 4446" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4404 C712.5 4463.0 615.0 4463.0 615.0 4521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4479 C517.5 4500.5 615.0 4500.5 615.0 4521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4479 C517.5 4538.0 517.5 4538.0 517.5 4596" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4479 C712.5 4538.0 517.5 4538.0 517.5 4596" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4479 C712.5 4538.0 712.5 4538.0 712.5 4596" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 4554 C615.0 4575.5 517.5 4575.5 517.5 4596" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 4554 C615.0 4575.5 712.5 4575.5 712.5 4596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4629 C517.5 4650.5 615.0 4650.5 615.0 4671" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4629 C517.5 4650.5 615.0 4650.5 615.0 4671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4629 C712.5 4650.5 615.0 4650.5 615.0 4671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4629 C712.5 4650.5 615.0 4650.5 615.0 4671" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 4704 C615.0 4725.5 517.5 4725.5 517.5 4746" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 4704 C615.0 4725.5 712.5 4725.5 712.5 4746" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4779 C517.5 4800.5 322.5 4800.5 322.5 4821" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4779 C517.5 4800.5 517.5 4800.5 517.5 4821" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 4854 C322.5 4875.5 322.5 4875.5 322.5 4896" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 4854 C322.5 4875.5 517.5 4875.5 517.5 4896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4854 C517.5 4875.5 517.5 4875.5 517.5 4896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4854 C517.5 4913.0 420.0 4913.0 420.0 4971" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 4929 C322.5 4950.5 420.0 4950.5 420.0 4971" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 4929 C322.5 4950.5 615.0 4950.5 615.0 4971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4929 C517.5 4950.5 615.0 4950.5 615.0 4971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 4929 C517.5 4988.0 420.0 4988.0 420.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M420.0 5004 C420.0 5025.5 420.0 5025.5 420.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M420.0 5004 C420.0 5025.5 420.0 5025.5 420.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5004 C615.0 5063.0 615.0 5063.0 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5004 C615.0 5063.0 615.0 5063.0 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M420.0 5079 C420.0 5100.5 615.0 5100.5 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M420.0 5079 C420.0 5100.5 615.0 5100.5 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4779 C712.5 4800.5 712.5 4800.5 712.5 4821" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4779 C712.5 4800.5 907.5 4800.5 907.5 4821" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4854 C712.5 4875.5 712.5 4875.5 712.5 4896" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4854 C712.5 4875.5 907.5 4875.5 907.5 4896" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 4854 C907.5 4875.5 907.5 4875.5 907.5 4896" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 4854 C907.5 4913.0 810.0 4913.0 810.0 4971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4929 C712.5 4950.5 810.0 4950.5 810.0 4971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 4929 C712.5 4988.0 615.0 4988.0 615.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 4929 C907.5 4988.0 615.0 4988.0 615.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 4929 C907.5 4988.0 810.0 4988.0 810.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M810.0 5004 C810.0 5025.5 615.0 5025.5 615.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M810.0 5004 C810.0 5025.5 810.0 5025.5 810.0 5046" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5079 C615.0 5100.5 615.0 5100.5 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5079 C615.0 5100.5 615.0 5100.5 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M810.0 5079 C810.0 5100.5 615.0 5100.5 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M810.0 5079 C810.0 5100.5 615.0 5100.5 615.0 5121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5154 C615.0 5175.5 517.5 5175.5 517.5 5196" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5154 C615.0 5175.5 712.5 5175.5 712.5 5196" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5229 C517.5 5250.5 517.5 5250.5 517.5 5271" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5229 C517.5 5250.5 712.5 5250.5 712.5 5271" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5229 C712.5 5250.5 712.5 5250.5 712.5 5271" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5229 C712.5 5288.0 615.0 5288.0 615.0 5346" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5304 C517.5 5325.5 615.0 5325.5 615.0 5346" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5304 C517.5 5363.0 517.5 5363.0 517.5 5421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5304 C712.5 5363.0 517.5 5363.0 517.5 5421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5304 C712.5 5363.0 712.5 5363.0 712.5 5421" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5379 C615.0 5400.5 517.5 5400.5 517.5 5421" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5379 C615.0 5400.5 712.5 5400.5 712.5 5421" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5454 C517.5 5475.5 615.0 5475.5 615.0 5496" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5454 C517.5 5475.5 615.0 5475.5 615.0 5496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5454 C712.5 5475.5 615.0 5475.5 615.0 5496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5454 C712.5 5475.5 615.0 5475.5 615.0 5496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5454 C712.5 5475.5 615.0 5475.5 615.0 5496" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5529 C615.0 5550.5 517.5 5550.5 517.5 5571" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5529 C615.0 5550.5 712.5 5550.5 712.5 5571" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5604 C517.5 5625.5 517.5 5625.5 517.5 5646" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5604 C517.5 5625.5 712.5 5625.5 712.5 5646" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5604 C712.5 5625.5 712.5 5625.5 712.5 5646" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5604 C712.5 5663.0 615.0 5663.0 615.0 5721" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5679 C517.5 5700.5 615.0 5700.5 615.0 5721" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5679 C517.5 5738.0 517.5 5738.0 517.5 5796" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5679 C712.5 5738.0 517.5 5738.0 517.5 5796" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5679 C712.5 5738.0 712.5 5738.0 712.5 5796" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5754 C615.0 5775.5 517.5 5775.5 517.5 5796" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5754 C615.0 5775.5 712.5 5775.5 712.5 5796" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5829 C517.5 5850.5 615.0 5850.5 615.0 5871" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5829 C517.5 5850.5 615.0 5850.5 615.0 5871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5829 C712.5 5850.5 615.0 5850.5 615.0 5871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5829 C712.5 5850.5 615.0 5850.5 615.0 5871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5829 C712.5 5850.5 615.0 5850.5 615.0 5871" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5904 C615.0 5925.5 517.5 5925.5 517.5 5946" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 5904 C615.0 5925.5 712.5 5925.5 712.5 5946" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5979 C517.5 6000.5 517.5 6000.5 517.5 6021" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 5979 C517.5 6000.5 712.5 6000.5 712.5 6021" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5979 C712.5 6000.5 712.5 6000.5 712.5 6021" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 5979 C712.5 6038.0 615.0 6038.0 615.0 6096" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6054 C517.5 6075.5 615.0 6075.5 615.0 6096" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6054 C517.5 6113.0 517.5 6113.0 517.5 6171" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6054 C712.5 6113.0 517.5 6113.0 517.5 6171" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6054 C712.5 6113.0 712.5 6113.0 712.5 6171" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6129 C615.0 6150.5 517.5 6150.5 517.5 6171" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6129 C615.0 6150.5 712.5 6150.5 712.5 6171" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6204 C517.5 6225.5 615.0 6225.5 615.0 6246" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6204 C517.5 6225.5 615.0 6225.5 615.0 6246" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6204 C712.5 6225.5 615.0 6225.5 615.0 6246" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6204 C712.5 6225.5 615.0 6225.5 615.0 6246" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6279 C615.0 6300.5 517.5 6300.5 517.5 6321" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6279 C615.0 6300.5 712.5 6300.5 712.5 6321" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6354 C517.5 6375.5 517.5 6375.5 517.5 6396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6354 C517.5 6375.5 712.5 6375.5 712.5 6396" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6354 C712.5 6375.5 712.5 6375.5 712.5 6396" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6354 C712.5 6413.0 615.0 6413.0 615.0 6471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6429 C517.5 6450.5 615.0 6450.5 615.0 6471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6429 C517.5 6488.0 517.5 6488.0 517.5 6546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6429 C712.5 6488.0 517.5 6488.0 517.5 6546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6429 C712.5 6488.0 712.5 6488.0 712.5 6546" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6504 C615.0 6525.5 517.5 6525.5 517.5 6546" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6504 C615.0 6525.5 712.5 6525.5 712.5 6546" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6579 C517.5 6600.5 615.0 6600.5 615.0 6621" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6579 C517.5 6600.5 615.0 6600.5 615.0 6621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6579 C712.5 6600.5 615.0 6600.5 615.0 6621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6579 C712.5 6600.5 615.0 6600.5 615.0 6621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6579 C712.5 6600.5 615.0 6600.5 615.0 6621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6654 C615.0 6675.5 517.5 6675.5 517.5 6696" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6654 C615.0 6675.5 712.5 6675.5 712.5 6696" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6729 C517.5 6750.5 517.5 6750.5 517.5 6771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6729 C517.5 6750.5 712.5 6750.5 712.5 6771" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6729 C712.5 6750.5 712.5 6750.5 712.5 6771" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6729 C712.5 6788.0 615.0 6788.0 615.0 6846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6804 C517.5 6825.5 615.0 6825.5 615.0 6846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6804 C517.5 6863.0 517.5 6863.0 517.5 6921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6804 C712.5 6863.0 517.5 6863.0 517.5 6921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6804 C712.5 6863.0 712.5 6863.0 712.5 6921" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6879 C615.0 6900.5 517.5 6900.5 517.5 6921" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 6879 C615.0 6900.5 712.5 6900.5 712.5 6921" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6954 C517.5 6975.5 615.0 6975.5 615.0 6996" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 6954 C517.5 6975.5 615.0 6975.5 615.0 6996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6954 C712.5 6975.5 615.0 6975.5 615.0 6996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6954 C712.5 6975.5 615.0 6975.5 615.0 6996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 6954 C712.5 6975.5 615.0 6975.5 615.0 6996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7029 C615.0 7050.5 517.5 7050.5 517.5 7071" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7029 C615.0 7050.5 712.5 7050.5 712.5 7071" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7104 C517.5 7125.5 517.5 7125.5 517.5 7146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7104 C517.5 7125.5 712.5 7125.5 712.5 7146" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7104 C712.5 7125.5 712.5 7125.5 712.5 7146" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7104 C712.5 7163.0 615.0 7163.0 615.0 7221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7179 C517.5 7200.5 615.0 7200.5 615.0 7221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7179 C517.5 7238.0 517.5 7238.0 517.5 7296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7179 C712.5 7238.0 517.5 7238.0 517.5 7296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7179 C712.5 7238.0 712.5 7238.0 712.5 7296" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7254 C615.0 7275.5 517.5 7275.5 517.5 7296" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7254 C615.0 7275.5 712.5 7275.5 712.5 7296" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7329 C517.5 7350.5 615.0 7350.5 615.0 7371" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7329 C517.5 7350.5 615.0 7350.5 615.0 7371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7329 C712.5 7350.5 615.0 7350.5 615.0 7371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7329 C712.5 7350.5 615.0 7350.5 615.0 7371" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7404 C615.0 7425.5 517.5 7425.5 517.5 7446" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7404 C615.0 7425.5 712.5 7425.5 712.5 7446" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7479 C517.5 7500.5 517.5 7500.5 517.5 7521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7479 C517.5 7500.5 712.5 7500.5 712.5 7521" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7479 C712.5 7500.5 712.5 7500.5 712.5 7521" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7479 C712.5 7538.0 615.0 7538.0 615.0 7596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7554 C517.5 7575.5 615.0 7575.5 615.0 7596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7554 C517.5 7613.0 517.5 7613.0 517.5 7671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7554 C712.5 7613.0 517.5 7613.0 517.5 7671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7554 C712.5 7613.0 712.5 7613.0 712.5 7671" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7629 C615.0 7650.5 517.5 7650.5 517.5 7671" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7629 C615.0 7650.5 712.5 7650.5 712.5 7671" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7704 C517.5 7725.5 615.0 7725.5 615.0 7746" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7704 C517.5 7725.5 615.0 7725.5 615.0 7746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7704 C712.5 7725.5 615.0 7725.5 615.0 7746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7704 C712.5 7725.5 615.0 7725.5 615.0 7746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7704 C712.5 7725.5 615.0 7725.5 615.0 7746" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7779 C615.0 7800.5 517.5 7800.5 517.5 7821" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 7779 C615.0 7800.5 712.5 7800.5 712.5 7821" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7854 C517.5 7875.5 517.5 7875.5 517.5 7896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7854 C517.5 7875.5 712.5 7875.5 712.5 7896" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7854 C712.5 7875.5 712.5 7875.5 712.5 7896" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7854 C712.5 7913.0 615.0 7913.0 615.0 7971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7929 C517.5 7950.5 615.0 7950.5 615.0 7971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 7929 C517.5 7988.0 517.5 7988.0 517.5 8046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7929 C712.5 7988.0 517.5 7988.0 517.5 8046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 7929 C712.5 7988.0 712.5 7988.0 712.5 8046" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8004 C615.0 8025.5 517.5 8025.5 517.5 8046" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8004 C615.0 8025.5 712.5 8025.5 712.5 8046" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8079 C517.5 8100.5 615.0 8100.5 615.0 8121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8079 C517.5 8100.5 615.0 8100.5 615.0 8121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8079 C517.5 8100.5 615.0 8100.5 615.0 8121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8079 C712.5 8100.5 615.0 8100.5 615.0 8121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8079 C712.5 8100.5 615.0 8100.5 615.0 8121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8154 C615.0 8175.5 517.5 8175.5 517.5 8196" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8154 C615.0 8175.5 712.5 8175.5 712.5 8196" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8229 C517.5 8250.5 517.5 8250.5 517.5 8271" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8229 C517.5 8250.5 712.5 8250.5 712.5 8271" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8229 C712.5 8250.5 712.5 8250.5 712.5 8271" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8229 C712.5 8288.0 615.0 8288.0 615.0 8346" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8304 C517.5 8325.5 615.0 8325.5 615.0 8346" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8304 C517.5 8363.0 517.5 8363.0 517.5 8421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8304 C712.5 8363.0 517.5 8363.0 517.5 8421" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8304 C712.5 8363.0 712.5 8363.0 712.5 8421" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8379 C615.0 8400.5 517.5 8400.5 517.5 8421" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8379 C615.0 8400.5 712.5 8400.5 712.5 8421" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8454 C517.5 8475.5 615.0 8475.5 615.0 8496" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8454 C517.5 8475.5 615.0 8475.5 615.0 8496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8454 C712.5 8475.5 615.0 8475.5 615.0 8496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8454 C712.5 8475.5 615.0 8475.5 615.0 8496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8454 C712.5 8475.5 615.0 8475.5 615.0 8496" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8529 C615.0 8550.5 517.5 8550.5 517.5 8571" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8529 C615.0 8550.5 712.5 8550.5 712.5 8571" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8604 C517.5 8625.5 517.5 8625.5 517.5 8646" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8604 C517.5 8625.5 712.5 8625.5 712.5 8646" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8604 C712.5 8625.5 712.5 8625.5 712.5 8646" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8604 C712.5 8663.0 615.0 8663.0 615.0 8721" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8679 C517.5 8700.5 615.0 8700.5 615.0 8721" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8679 C517.5 8738.0 517.5 8738.0 517.5 8796" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8679 C712.5 8738.0 517.5 8738.0 517.5 8796" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8679 C712.5 8738.0 712.5 8738.0 712.5 8796" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8754 C615.0 8775.5 517.5 8775.5 517.5 8796" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8754 C615.0 8775.5 712.5 8775.5 712.5 8796" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8829 C517.5 8850.5 615.0 8850.5 615.0 8871" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8829 C517.5 8850.5 615.0 8850.5 615.0 8871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8829 C712.5 8850.5 615.0 8850.5 615.0 8871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8829 C712.5 8850.5 615.0 8850.5 615.0 8871" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8904 C615.0 8925.5 517.5 8925.5 517.5 8946" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 8904 C615.0 8925.5 712.5 8925.5 712.5 8946" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8979 C517.5 9000.5 517.5 9000.5 517.5 9021" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 8979 C517.5 9000.5 712.5 9000.5 712.5 9021" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8979 C712.5 9000.5 712.5 9000.5 712.5 9021" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 8979 C712.5 9038.0 615.0 9038.0 615.0 9096" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9054 C517.5 9075.5 615.0 9075.5 615.0 9096" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9054 C517.5 9113.0 517.5 9113.0 517.5 9171" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9054 C712.5 9113.0 517.5 9113.0 517.5 9171" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9054 C712.5 9113.0 712.5 9113.0 712.5 9171" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9129 C615.0 9150.5 517.5 9150.5 517.5 9171" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9129 C615.0 9150.5 712.5 9150.5 712.5 9171" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9204 C517.5 9225.5 615.0 9225.5 615.0 9246" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9204 C517.5 9225.5 615.0 9225.5 615.0 9246" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9204 C517.5 9225.5 615.0 9225.5 615.0 9246" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9204 C712.5 9225.5 615.0 9225.5 615.0 9246" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9204 C712.5 9225.5 615.0 9225.5 615.0 9246" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9279 C615.0 9300.5 517.5 9300.5 517.5 9321" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9279 C615.0 9300.5 712.5 9300.5 712.5 9321" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9354 C517.5 9375.5 517.5 9375.5 517.5 9396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9354 C517.5 9375.5 712.5 9375.5 712.5 9396" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9354 C712.5 9375.5 712.5 9375.5 712.5 9396" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9354 C712.5 9413.0 615.0 9413.0 615.0 9471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9429 C517.5 9450.5 615.0 9450.5 615.0 9471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9429 C517.5 9488.0 517.5 9488.0 517.5 9546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9429 C712.5 9488.0 517.5 9488.0 517.5 9546" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9429 C712.5 9488.0 712.5 9488.0 712.5 9546" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9504 C615.0 9525.5 517.5 9525.5 517.5 9546" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9504 C615.0 9525.5 712.5 9525.5 712.5 9546" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9579 C517.5 9600.5 615.0 9600.5 615.0 9621" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9579 C517.5 9600.5 615.0 9600.5 615.0 9621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9579 C712.5 9600.5 615.0 9600.5 615.0 9621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9579 C712.5 9600.5 615.0 9600.5 615.0 9621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9654 C615.0 9675.5 517.5 9675.5 517.5 9696" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9654 C615.0 9675.5 712.5 9675.5 712.5 9696" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9729 C517.5 9750.5 517.5 9750.5 517.5 9771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9729 C517.5 9750.5 712.5 9750.5 712.5 9771" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9729 C712.5 9750.5 712.5 9750.5 712.5 9771" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9729 C712.5 9788.0 615.0 9788.0 615.0 9846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9804 C517.5 9825.5 615.0 9825.5 615.0 9846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9804 C517.5 9863.0 517.5 9863.0 517.5 9921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9804 C712.5 9863.0 517.5 9863.0 517.5 9921" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9804 C712.5 9863.0 712.5 9863.0 712.5 9921" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9879 C615.0 9900.5 517.5 9900.5 517.5 9921" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 9879 C615.0 9900.5 712.5 9900.5 712.5 9921" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9954 C517.5 9975.5 615.0 9975.5 615.0 9996" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 9954 C517.5 9975.5 615.0 9975.5 615.0 9996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9954 C712.5 9975.5 615.0 9975.5 615.0 9996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9954 C712.5 9975.5 615.0 9975.5 615.0 9996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 9954 C712.5 9975.5 615.0 9975.5 615.0 9996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10029 C615.0 10050.5 517.5 10050.5 517.5 10071" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10029 C615.0 10050.5 712.5 10050.5 712.5 10071" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10104 C517.5 10125.5 517.5 10125.5 517.5 10146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10104 C517.5 10125.5 712.5 10125.5 712.5 10146" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10104 C712.5 10125.5 712.5 10125.5 712.5 10146" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10104 C712.5 10163.0 615.0 10163.0 615.0 10221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10179 C517.5 10200.5 615.0 10200.5 615.0 10221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10179 C517.5 10238.0 517.5 10238.0 517.5 10296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10179 C712.5 10238.0 517.5 10238.0 517.5 10296" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10179 C712.5 10238.0 712.5 10238.0 712.5 10296" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10254 C615.0 10275.5 517.5 10275.5 517.5 10296" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10254 C615.0 10275.5 712.5 10275.5 712.5 10296" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10329 C517.5 10350.5 615.0 10350.5 615.0 10371" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10329 C517.5 10350.5 615.0 10350.5 615.0 10371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10329 C712.5 10350.5 615.0 10350.5 615.0 10371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10329 C712.5 10350.5 615.0 10350.5 615.0 10371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10329 C712.5 10350.5 615.0 10350.5 615.0 10371" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10404 C615.0 10425.5 517.5 10425.5 517.5 10446" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10404 C615.0 10425.5 712.5 10425.5 712.5 10446" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10479 C517.5 10500.5 517.5 10500.5 517.5 10521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10479 C517.5 10500.5 712.5 10500.5 712.5 10521" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10479 C712.5 10500.5 712.5 10500.5 712.5 10521" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10479 C712.5 10538.0 615.0 10538.0 615.0 10596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10554 C517.5 10575.5 615.0 10575.5 615.0 10596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10554 C517.5 10613.0 517.5 10613.0 517.5 10671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10554 C712.5 10613.0 517.5 10613.0 517.5 10671" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10554 C712.5 10613.0 712.5 10613.0 712.5 10671" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10629 C615.0 10650.5 517.5 10650.5 517.5 10671" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 10629 C615.0 10650.5 712.5 10650.5 712.5 10671" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10704 C517.5 10725.5 615.0 10725.5 615.0 10746" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10704 C517.5 10725.5 615.0 10725.5 615.0 10746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10704 C712.5 10725.5 615.0 10725.5 615.0 10746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10704 C712.5 10725.5 615.0 10725.5 615.0 10746" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 10779 C615.0 10800.5 517.5 10800.5 517.5 10821" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 10779 C615.0 10800.5 712.5 10800.5 712.5 10821" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10854 C517.5 10875.5 322.5 10875.5 322.5 10896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10854 C517.5 10875.5 517.5 10875.5 517.5 10896" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 10929 C322.5 10950.5 322.5 10950.5 322.5 10971" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 10929 C322.5 10950.5 517.5 10950.5 517.5 10971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10929 C517.5 10950.5 517.5 10950.5 517.5 10971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 10929 C517.5 10988.0 517.5 10988.0 517.5 11046" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 11004 C322.5 11025.5 517.5 11025.5 517.5 11046" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 11004 C322.5 11063.0 322.5 11063.0 322.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11004 C517.5 11063.0 322.5 11063.0 322.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11004 C517.5 11063.0 517.5 11063.0 517.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11079 C517.5 11100.5 322.5 11100.5 322.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11079 C517.5 11100.5 517.5 11100.5 517.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 11154 C322.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M322.5 11154 C322.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11154 C517.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11154 C517.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10854 C712.5 10875.5 712.5 10875.5 712.5 10896" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10854 C712.5 10875.5 907.5 10875.5 907.5 10896" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10929 C712.5 10950.5 712.5 10950.5 712.5 10971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 10929 C712.5 10950.5 907.5 10950.5 907.5 10971" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 10929 C907.5 10950.5 907.5 10950.5 907.5 10971" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 10929 C907.5 10988.0 712.5 10988.0 712.5 11046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11004 C712.5 11025.5 712.5 11025.5 712.5 11046" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11004 C712.5 11063.0 712.5 11063.0 712.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 11004 C907.5 11063.0 712.5 11063.0 712.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 11004 C907.5 11063.0 907.5 11063.0 907.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11079 C712.5 11100.5 712.5 11100.5 712.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11079 C712.5 11100.5 907.5 11100.5 907.5 11121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11154 C712.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11154 C712.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 11154 C907.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M907.5 11154 C907.5 11175.5 615.0 11175.5 615.0 11196" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11229 C615.0 11250.5 517.5 11250.5 517.5 11271" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11229 C615.0 11250.5 712.5 11250.5 712.5 11271" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11304 C517.5 11325.5 517.5 11325.5 517.5 11346" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11304 C517.5 11325.5 712.5 11325.5 712.5 11346" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11304 C712.5 11325.5 712.5 11325.5 712.5 11346" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11304 C712.5 11363.0 615.0 11363.0 615.0 11421" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11379 C517.5 11400.5 615.0 11400.5 615.0 11421" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11379 C517.5 11438.0 517.5 11438.0 517.5 11496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11379 C712.5 11438.0 517.5 11438.0 517.5 11496" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11379 C712.5 11438.0 712.5 11438.0 712.5 11496" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11454 C615.0 11475.5 517.5 11475.5 517.5 11496" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11454 C615.0 11475.5 712.5 11475.5 712.5 11496" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11529 C517.5 11550.5 615.0 11550.5 615.0 11571" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11529 C517.5 11550.5 615.0 11550.5 615.0 11571" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11529 C712.5 11550.5 615.0 11550.5 615.0 11571" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11529 C712.5 11550.5 615.0 11550.5 615.0 11571" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11604 C615.0 11625.5 517.5 11625.5 517.5 11646" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11604 C615.0 11625.5 712.5 11625.5 712.5 11646" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11679 C517.5 11700.5 517.5 11700.5 517.5 11721" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11679 C517.5 11700.5 712.5 11700.5 712.5 11721" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11679 C712.5 11700.5 712.5 11700.5 712.5 11721" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11679 C712.5 11738.0 615.0 11738.0 615.0 11796" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11754 C517.5 11775.5 615.0 11775.5 615.0 11796" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11754 C517.5 11813.0 517.5 11813.0 517.5 11871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11754 C712.5 11813.0 517.5 11813.0 517.5 11871" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11754 C712.5 11813.0 712.5 11813.0 712.5 11871" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11829 C615.0 11850.5 517.5 11850.5 517.5 11871" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11829 C615.0 11850.5 712.5 11850.5 712.5 11871" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11904 C517.5 11925.5 615.0 11925.5 615.0 11946" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 11904 C517.5 11925.5 615.0 11925.5 615.0 11946" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11904 C712.5 11925.5 615.0 11925.5 615.0 11946" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 11904 C712.5 11925.5 615.0 11925.5 615.0 11946" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11979 C615.0 12000.5 517.5 12000.5 517.5 12021" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 11979 C615.0 12000.5 712.5 12000.5 712.5 12021" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12054 C517.5 12075.5 517.5 12075.5 517.5 12096" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12054 C517.5 12075.5 712.5 12075.5 712.5 12096" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12054 C712.5 12075.5 712.5 12075.5 712.5 12096" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12054 C712.5 12113.0 615.0 12113.0 615.0 12171" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12129 C517.5 12150.5 615.0 12150.5 615.0 12171" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12129 C517.5 12188.0 517.5 12188.0 517.5 12246" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12129 C712.5 12188.0 517.5 12188.0 517.5 12246" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12129 C712.5 12188.0 712.5 12188.0 712.5 12246" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12204 C615.0 12225.5 517.5 12225.5 517.5 12246" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12204 C615.0 12225.5 712.5 12225.5 712.5 12246" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12279 C517.5 12300.5 615.0 12300.5 615.0 12321" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12279 C517.5 12300.5 615.0 12300.5 615.0 12321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12279 C712.5 12300.5 615.0 12300.5 615.0 12321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12279 C712.5 12300.5 615.0 12300.5 615.0 12321" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12279 C712.5 12300.5 615.0 12300.5 615.0 12321" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12354 C615.0 12375.5 517.5 12375.5 517.5 12396" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12354 C615.0 12375.5 712.5 12375.5 712.5 12396" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12429 C517.5 12450.5 517.5 12450.5 517.5 12471" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12429 C517.5 12450.5 712.5 12450.5 712.5 12471" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12429 C712.5 12450.5 712.5 12450.5 712.5 12471" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12429 C712.5 12488.0 615.0 12488.0 615.0 12546" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12504 C517.5 12525.5 615.0 12525.5 615.0 12546" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12504 C517.5 12563.0 517.5 12563.0 517.5 12621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12504 C712.5 12563.0 517.5 12563.0 517.5 12621" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12504 C712.5 12563.0 712.5 12563.0 712.5 12621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12579 C615.0 12600.5 517.5 12600.5 517.5 12621" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12579 C615.0 12600.5 712.5 12600.5 712.5 12621" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12654 C517.5 12675.5 615.0 12675.5 615.0 12696" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12654 C517.5 12675.5 615.0 12675.5 615.0 12696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12654 C712.5 12675.5 615.0 12675.5 615.0 12696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12654 C712.5 12675.5 615.0 12675.5 615.0 12696" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12654 C712.5 12675.5 615.0 12675.5 615.0 12696" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12729 C615.0 12750.5 517.5 12750.5 517.5 12771" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12729 C615.0 12750.5 712.5 12750.5 712.5 12771" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12804 C517.5 12825.5 517.5 12825.5 517.5 12846" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12804 C517.5 12825.5 712.5 12825.5 712.5 12846" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12804 C712.5 12825.5 712.5 12825.5 712.5 12846" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12804 C712.5 12863.0 615.0 12863.0 615.0 12921" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12879 C517.5 12900.5 615.0 12900.5 615.0 12921" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 12879 C517.5 12938.0 517.5 12938.0 517.5 12996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12879 C712.5 12938.0 517.5 12938.0 517.5 12996" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 12879 C712.5 12938.0 712.5 12938.0 712.5 12996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12954 C615.0 12975.5 517.5 12975.5 517.5 12996" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 12954 C615.0 12975.5 712.5 12975.5 712.5 12996" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13029 C517.5 13050.5 615.0 13050.5 615.0 13071" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13029 C517.5 13050.5 615.0 13050.5 615.0 13071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13029 C712.5 13050.5 615.0 13050.5 615.0 13071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13029 C712.5 13050.5 615.0 13050.5 615.0 13071" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13029 C712.5 13050.5 615.0 13050.5 615.0 13071" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13104 C615.0 13125.5 517.5 13125.5 517.5 13146" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13104 C615.0 13125.5 712.5 13125.5 712.5 13146" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13179 C517.5 13200.5 517.5 13200.5 517.5 13221" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13179 C517.5 13200.5 712.5 13200.5 712.5 13221" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13179 C712.5 13200.5 712.5 13200.5 712.5 13221" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13179 C712.5 13238.0 615.0 13238.0 615.0 13296" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13254 C517.5 13275.5 615.0 13275.5 615.0 13296" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13254 C517.5 13313.0 517.5 13313.0 517.5 13371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13254 C712.5 13313.0 517.5 13313.0 517.5 13371" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13254 C712.5 13313.0 712.5 13313.0 712.5 13371" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13329 C615.0 13350.5 517.5 13350.5 517.5 13371" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13329 C615.0 13350.5 712.5 13350.5 712.5 13371" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13404 C517.5 13425.5 615.0 13425.5 615.0 13446" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13404 C517.5 13425.5 615.0 13425.5 615.0 13446" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13404 C517.5 13425.5 615.0 13425.5 615.0 13446" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13404 C712.5 13425.5 615.0 13425.5 615.0 13446" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13404 C712.5 13425.5 615.0 13425.5 615.0 13446" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13479 C615.0 13500.5 517.5 13500.5 517.5 13521" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13479 C615.0 13500.5 712.5 13500.5 712.5 13521" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13554 C517.5 13575.5 517.5 13575.5 517.5 13596" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13554 C517.5 13575.5 712.5 13575.5 712.5 13596" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13554 C712.5 13575.5 712.5 13575.5 712.5 13596" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13554 C712.5 13613.0 615.0 13613.0 615.0 13671" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13629 C517.5 13650.5 615.0 13650.5 615.0 13671" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13629 C517.5 13688.0 517.5 13688.0 517.5 13746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13629 C712.5 13688.0 517.5 13688.0 517.5 13746" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13629 C712.5 13688.0 712.5 13688.0 712.5 13746" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13704 C615.0 13725.5 517.5 13725.5 517.5 13746" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13704 C615.0 13725.5 712.5 13725.5 712.5 13746" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13779 C517.5 13800.5 615.0 13800.5 615.0 13821" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13779 C517.5 13800.5 615.0 13800.5 615.0 13821" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13779 C712.5 13800.5 615.0 13800.5 615.0 13821" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13779 C712.5 13800.5 615.0 13800.5 615.0 13821" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13854 C615.0 13875.5 517.5 13875.5 517.5 13896" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 13854 C615.0 13875.5 712.5 13875.5 712.5 13896" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13929 C517.5 13950.5 517.5 13950.5 517.5 13971" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 13929 C517.5 13950.5 712.5 13950.5 712.5 13971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13929 C712.5 13950.5 712.5 13950.5 712.5 13971" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 13929 C712.5 13988.0 615.0 13988.0 615.0 14046" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 14004 C517.5 14025.5 615.0 14025.5 615.0 14046" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 14004 C517.5 14063.0 517.5 14063.0 517.5 14121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 14004 C712.5 14063.0 517.5 14063.0 517.5 14121" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 14004 C712.5 14063.0 712.5 14063.0 712.5 14121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 14079 C615.0 14100.5 517.5 14100.5 517.5 14121" marker-end="url(#flecha)"/>
+<path class="e " d="M615.0 14079 C615.0 14100.5 712.5 14100.5 712.5 14121" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 14154 C517.5 14175.5 615.0 14175.5 615.0 14196" marker-end="url(#flecha)"/>
+<path class="e " d="M517.5 14154 C517.5 14175.5 615.0 14175.5 615.0 14196" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 14154 C712.5 14175.5 615.0 14175.5 615.0 14196" marker-end="url(#flecha)"/>
+<path class="e " d="M712.5 14154 C712.5 14175.5 615.0 14175.5 615.0 14196" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 14229 C615.0 14250.5 322.5 14250.5 322.5 14271" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 14229 C615.0 14250.5 517.5 14250.5 517.5 14271" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 14229 C615.0 14250.5 712.5 14250.5 712.5 14271" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 14229 C615.0 14250.5 907.5 14250.5 907.5 14271" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 14229 C615.0 14250.5 1102.5 14250.5 1102.5 14271" marker-end="url(#flecha)"/>
+<path class="e check" d="M615.0 14229 C615.0 14250.5 127.5 14250.5 127.5 14271" marker-end="url(#flecha)"/>
+<g id="intro" class="decision"><title>intro &middot; Nueva Jersey, 1999. Eres Tony Soprano, jefe de la familia criminal DiMeo: violento, carismático y mucho más frágil de lo que aparentas. Tienes esposa, dos hijos, una madre imposible... y un secreto: algo dentro de ti empieza a romperse.</title><rect x="532.0" y="22" width="166" height="32" rx="7"/><text x="615.0" y="43">intro</text></g>
+<g id="intro2" class="decision"><title>intro2 &middot; Cada decisión moverá cinco medidores: DINERO, RESPETO, FAMILIA, PAZ MENTAL y CALOR FBI. Si RESPETO, FAMILIA o PAZ MENTAL llegan a 0, o el CALOR llega a 100, tu historia termina. Ojo: el respeto se desgasta con el tiempo y hay que ganárselo de nuevo en cada temporada. Hay 9 finale</title><rect x="532.0" y="97" width="166" height="32" rx="7"/><text x="615.0" y="118">intro2</text></g>
+<g id="pa1" class="decision"><title>pa1 &middot; Amanece en North Caldwell. Los patos de tu alberca levantan el vuelo y, de pronto, sientes un vacío en el pecho. ¿Qué haces?</title><rect x="532.0" y="172" width="166" height="32" rx="7"/><text x="615.0" y="193">pa1</text></g>
+<g id="pa2" class="decision"><title>pa2 &middot; Carmela nota que andas ido. «¿Otra vez con esa cara?», pregunta mientras prepara el desayuno.</title><rect x="434.5" y="247" width="166" height="32" rx="7"/><text x="517.5" y="268">pa2</text></g>
+<g id="pa3" class="decision"><title>pa3 &middot; Carmela te pide llevar a A.J. a la escuela y revisar unos papeles con el contador.</title><rect x="629.5" y="247" width="166" height="32" rx="7"/><text x="712.5" y="268">pa3</text></g>
+<g id="pa4" class="decision"><title>pa4 &middot; Carmela sugiere ir al médico. Tu orgullo se retuerce como una soga.</title><rect x="434.5" y="322" width="166" height="32" rx="7"/><text x="517.5" y="343">pa4</text></g>
+<g id="pa5" class="decision"><title>pa5 &middot; En la carnicería Satriale&#x27;s, Paulie se queja de su porcentaje mientras Silvio te observa con atención.</title><rect x="629.5" y="322" width="166" height="32" rx="7"/><text x="712.5" y="343">pa5</text></g>
+<g id="pa6" class="decision"><title>pa6 &middot; Conduces por la autopista. Un recuerdo de tu madre te aprieta la garganta.</title><rect x="532.0" y="397" width="166" height="32" rx="7"/><text x="615.0" y="418">pa6</text></g>
+<g id="pa7" class="decision"><title>pa7 &middot; En la barbacoa familiar el mundo se apaga: te desmayas. En urgencias, el doctor habla de ataques de pánico y recomienda a una psiquiatra, la doctora Melfi.</title><rect x="434.5" y="472" width="166" height="32" rx="7"/><text x="517.5" y="493">pa7</text></g>
+<g id="pa8" class="decision"><title>pa8 &middot; Te desmayas en plena barbacoa. Al despertar, Carmela sostiene tu mano y el médico te entrega una tarjeta con el nombre de la doctora Melfi.</title><rect x="629.5" y="472" width="166" height="32" rx="7"/><text x="712.5" y="493">pa8</text></g>
+<g id="t1a1" class="decision"><title>t1a1 &middot; [[orgullo:Llegas a regañadientes. ]]La doctora Melfi te pide que hables de lo que te trajo aquí. Sabe poco de ti, y tú sabes que cada palabra puede costarte caro.</title><rect x="532.0" y="547" width="166" height="32" rx="7"/><text x="615.0" y="568">t1a1</text></g>
+<g id="t1a2" class="decision"><title>t1a2 &middot; Melfi pregunta por tu madre. El nombre de Livia cae como una piedra en la sala.</title><rect x="434.5" y="622" width="166" height="32" rx="7"/><text x="517.5" y="643">t1a2</text></g>
+<g id="t1a3" class="decision"><title>t1a3 &middot; Melfi insiste en que dejes de mentir si quieres mejorar.</title><rect x="629.5" y="622" width="166" height="32" rx="7"/><text x="712.5" y="643">t1a3</text></g>
+<g id="t1a4" class="decision"><title>t1a4 &middot; Recuerdas la cocina de tu infancia, los gritos, el cigarro de tu madre.</title><rect x="434.5" y="697" width="166" height="32" rx="7"/><text x="517.5" y="718">t1a4</text></g>
+<g id="t1a5" class="decision"><title>t1a5 &middot; Melfi te receta Prozac para controlar los ataques.</title><rect x="629.5" y="697" width="166" height="32" rx="7"/><text x="712.5" y="718">t1a5</text></g>
+<g id="t1a6" class="decision"><title>t1a6 &middot; En casa, Carmela pregunta cómo te fue en la terapia.</title><rect x="532.0" y="772" width="166" height="32" rx="7"/><text x="615.0" y="793">t1a6</text></g>
+<g id="t1a7" class="decision"><title>t1a7 &middot; Paulie te vio salir del consultorio y pregunta qué hacías ahí.</title><rect x="434.5" y="847" width="166" height="32" rx="7"/><text x="517.5" y="868">t1a7</text></g>
+<g id="t1a8" class="decision"><title>t1a8 &middot; Llegas al Bing: tus hombres notan que algo cambió en ti.</title><rect x="629.5" y="847" width="166" height="32" rx="7"/><text x="712.5" y="868">t1a8</text></g>
+<g id="t1b1" class="decision"><title>t1b1 &middot; Tu madre te recibe con reproches: nunca la visitas, nadie la quiere. Su mirada es fría como un cuchillo.</title><rect x="532.0" y="922" width="166" height="32" rx="7"/><text x="615.0" y="943">t1b1</text></g>
+<g id="t1b2" class="decision"><title>t1b2 &middot; Livia critica a Carmela: «esa mujer solo quiere tu dinero».</title><rect x="434.5" y="997" width="166" height="32" rx="7"/><text x="517.5" y="1018">t1b2</text></g>
+<g id="t1b3" class="decision"><title>t1b3 &middot; Livia propone mudarse al asilo Green Grove. Suena a trampa y a chantaje.</title><rect x="629.5" y="997" width="166" height="32" rx="7"/><text x="712.5" y="1018">t1b3</text></g>
+<g id="t1b4" class="decision"><title>t1b4 &middot; Livia llora, o finge llorar. Nunca sabes cuál de las dos.</title><rect x="434.5" y="1072" width="166" height="32" rx="7"/><text x="517.5" y="1093">t1b4</text></g>
+<g id="t1b5" class="decision"><title>t1b5 &middot; Tu tío Junior te cita en un restaurante. Habla de «respeto» y de «las viejas costumbres».</title><rect x="629.5" y="1072" width="166" height="32" rx="7"/><text x="712.5" y="1093">t1b5</text></g>
+<g id="t1b6" class="decision"><title>t1b6 &middot; En la entrada de la casa de Livia ves a Junior salir a escondidas.</title><rect x="532.0" y="1147" width="166" height="32" rx="7"/><text x="615.0" y="1168">t1b6</text></g>
+<g id="t1b7" class="decision"><title>t1b7 &middot; Junior te trata con una amabilidad que no le conocías. Algo no cuadra.</title><rect x="434.5" y="1222" width="166" height="32" rx="7"/><text x="517.5" y="1243">t1b7</text></g>
+<g id="t1b8" class="decision"><title>t1b8 &middot; Livia te pide dinero «para sus cosas» y vuelve a llamarte desagradecido.</title><rect x="629.5" y="1222" width="166" height="32" rx="7"/><text x="712.5" y="1243">t1b8</text></g>
+<g id="t1c1" class="decision"><title>t1c1 &middot; Christopher llega presumiendo que «arregló» a un tipo de la competencia sin permiso. Quiere reconocimiento.</title><rect x="532.0" y="1297" width="166" height="32" rx="7"/><text x="615.0" y="1318">t1c1</text></g>
+<g id="t1c2" class="decision"><title>t1c2 &middot; Paulie se pone celoso del ascenso de Christopher.</title><rect x="434.5" y="1372" width="166" height="32" rx="7"/><text x="517.5" y="1393">t1c2</text></g>
+<g id="t1c3" class="decision"><title>t1c3 &middot; Christopher se enfurece y amenaza con irse a trabajar por su cuenta.</title><rect x="629.5" y="1372" width="166" height="32" rx="7"/><text x="712.5" y="1393">t1c3</text></g>
+<g id="t1c4" class="decision"><title>t1c4 &middot; Silvio trae un rumor: un antiguo socio habla con los federales.</title><rect x="434.5" y="1447" width="166" height="32" rx="7"/><text x="517.5" y="1468">t1c4</text></g>
+<g id="t1c5" class="decision"><title>t1c5 &middot; Adriana, la novia de Christopher, te pide que no lo metas en problemas.</title><rect x="629.5" y="1447" width="166" height="32" rx="7"/><text x="712.5" y="1468">t1c5</text></g>
+<g id="t1c6" class="decision"><title>t1c6 &middot; Christopher aparece drogado a medianoche, balbuceando.</title><rect x="532.0" y="1522" width="166" height="32" rx="7"/><text x="615.0" y="1543">t1c6</text></g>
+<g id="t1c7" class="decision"><title>t1c7 &middot; Llega un cargamento robado al Bing: mucho dinero, mucho riesgo.</title><rect x="434.5" y="1597" width="166" height="32" rx="7"/><text x="517.5" y="1618">t1c7</text></g>
+<g id="t1c8" class="decision"><title>t1c8 &middot; Un policía local empieza a hacer preguntas incómodas.</title><rect x="629.5" y="1597" width="166" height="32" rx="7"/><text x="712.5" y="1618">t1c8</text></g>
+<g id="t1d1" class="decision"><title>t1d1 &middot; Viaje con Meadow a visitar universidades. Ella pregunta qué haces realmente para vivir.</title><rect x="532.0" y="1672" width="166" height="32" rx="7"/><text x="615.0" y="1693">t1d1</text></g>
+<g id="t1d2" class="decision"><title>t1d2 &middot; Meadow insiste: «¿Eres como en las películas, papá?».</title><rect x="434.5" y="1747" width="166" height="32" rx="7"/><text x="517.5" y="1768">t1d2</text></g>
+<g id="t1d3" class="decision"><title>t1d3 &middot; Meadow sospecha, pero calla. Se nota la distancia.</title><rect x="629.5" y="1747" width="166" height="32" rx="7"/><text x="712.5" y="1768">t1d3</text></g>
+<g id="t1d4" class="decision"><title>t1d4 &middot; En una gasolinera reconoces a Fabian, un antiguo socio que ahora es informante.</title><rect x="434.5" y="1822" width="166" height="32" rx="7"/><text x="517.5" y="1843">t1d4</text></g>
+<g id="t1d5" class="decision"><title>t1d5 &middot; Un hombre te mira con miedo desde otro auto. Es Fabian, el informante.</title><rect x="629.5" y="1822" width="166" height="32" rx="7"/><text x="712.5" y="1843">t1d5</text></g>
+<g id="t1d6" class="decision"><title>t1d6 &middot; Sigues a Fabian mientras Meadow recorre el campus con una guía. Estás a solas con él.</title><rect x="532.0" y="1897" width="166" height="32" rx="7"/><text x="615.0" y="1918">t1d6</text></g>
+<g id="t1d7" class="decision"><title>t1d7 &middot; Meadow vuelve entusiasmada del campus. [[mato_informante:Tus manos aún tiemblan.]]</title><rect x="434.5" y="1972" width="166" height="32" rx="7"/><text x="517.5" y="1993">t1d7</text></g>
+<g id="t1d8" class="decision"><title>t1d8 &middot; Camino a casa, Meadow se duerme en el asiento. Te quedas con tus pensamientos.</title><rect x="629.5" y="1972" width="166" height="32" rx="7"/><text x="712.5" y="1993">t1d8</text></g>
+<g id="t1e1" class="decision"><title>t1e1 &middot; El director llama: A.J. se metió en problemas por burlarse de un compañero.</title><rect x="532.0" y="2047" width="166" height="32" rx="7"/><text x="615.0" y="2068">t1e1</text></g>
+<g id="t1e2" class="decision"><title>t1e2 &middot; El director no cede fácilmente.</title><rect x="434.5" y="2122" width="166" height="32" rx="7"/><text x="517.5" y="2143">t1e2</text></g>
+<g id="t1e3" class="decision"><title>t1e3 &middot; Carmela te reclama que nunca estás cuando se te necesita.</title><rect x="629.5" y="2122" width="166" height="32" rx="7"/><text x="712.5" y="2143">t1e3</text></g>
+<g id="t1e4" class="decision"><title>t1e4 &middot; A.J. te mira con admiración al saber lo que hiciste.</title><rect x="434.5" y="2197" width="166" height="32" rx="7"/><text x="517.5" y="2218">t1e4</text></g>
+<g id="t1e5" class="decision"><title>t1e5 &middot; Carmela propone ir con un sacerdote a hablar de la familia.</title><rect x="629.5" y="2197" width="166" height="32" rx="7"/><text x="712.5" y="2218">t1e5</text></g>
+<g id="t1e6" class="decision"><title>t1e6 &middot; A.J. rompe una ventana por frustración.</title><rect x="532.0" y="2272" width="166" height="32" rx="7"/><text x="615.0" y="2293">t1e6</text></g>
+<g id="t1e7" class="decision"><title>t1e7 &middot; Cena familiar tensa. Todos fingen que todo está bien.</title><rect x="434.5" y="2347" width="166" height="32" rx="7"/><text x="517.5" y="2368">t1e7</text></g>
+<g id="t1e8" class="decision"><title>t1e8 &middot; A.J. te pide que lo lleves a un partido, como cuando era niño.</title><rect x="629.5" y="2347" width="166" height="32" rx="7"/><text x="712.5" y="2368">t1e8</text></g>
+<g id="t1f1" class="decision"><title>t1f1 &middot; Junior te cita de nuevo con demasiada amabilidad. [[sospecha_junior:Recuerdas lo que viste: algo huele mal.]]</title><rect x="532.0" y="2422" width="166" height="32" rx="7"/><text x="615.0" y="2443">t1f1</text></g>
+<g id="t1f2" class="decision"><title>t1f2 &middot; Junior habla de lealtad con una sonrisa que no llega a los ojos.</title><rect x="434.5" y="2497" width="166" height="32" rx="7"/><text x="517.5" y="2518">t1f2</text></g>
+<g id="t1f3" class="decision"><title>t1f3 &middot; En la mesa, Junior evita tu mirada. Un mesero desconocido te observa.</title><rect x="629.5" y="2497" width="166" height="32" rx="7"/><text x="712.5" y="2518">t1f3</text></g>
+<g id="t1f4" class="decision"><title>t1f4 &middot; Silvio nota un auto sospechoso afuera con dos hombres dentro.</title><rect x="434.5" y="2572" width="166" height="32" rx="7"/><text x="517.5" y="2593">t1f4</text></g>
+<g id="t1f5" class="decision"><title>t1f5 &middot; Livia te llama con una dulzura sospechosa. Quiere saber dónde estarás.</title><rect x="629.5" y="2572" width="166" height="32" rx="7"/><text x="712.5" y="2593">t1f5</text></g>
+<g id="t1f6" class="decision"><title>t1f6 &middot; Dos hombres armados irrumpen. Se oyen disparos.</title><rect x="532.0" y="2647" width="166" height="32" rx="7"/><text x="615.0" y="2668">t1f6</text></g>
+<g id="t1f7" class="decision"><title>t1f7 &middot; Sobrevives. Sabes quién movió los hilos: tu tío y, sobre todo, tu madre.</title><rect x="434.5" y="2722" width="166" height="32" rx="7"/><text x="517.5" y="2743">t1f7</text></g>
+<g id="t1f8" class="decision"><title>t1f8 &middot; Livia confiesa, con desprecio, que habló de más con Junior. No pide perdón.</title><rect x="629.5" y="2722" width="166" height="32" rx="7"/><text x="712.5" y="2743">t1f8</text></g>
+<g id="t2a1" class="decision"><title>t2a1 &middot; Richie Aprile sale de prisión y exige el lugar que «se ganó». Todos esperan tu respuesta.</title><rect x="532.0" y="2797" width="166" height="32" rx="7"/><text x="615.0" y="2818">t2a1</text></g>
+<g id="t2a2" class="decision"><title>t2a2 &middot; Richie pide un negocio grande, y lo pide rápido.</title><rect x="434.5" y="2872" width="166" height="32" rx="7"/><text x="517.5" y="2893">t2a2</text></g>
+<g id="t2a3" class="decision"><title>t2a3 &middot; Richie te insulta frente a Silvio y Paulie.</title><rect x="629.5" y="2872" width="166" height="32" rx="7"/><text x="712.5" y="2893">t2a3</text></g>
+<g id="t2a4" class="decision"><title>t2a4 &middot; Richie acepta el trato, pero ya pide más.</title><rect x="434.5" y="2947" width="166" height="32" rx="7"/><text x="517.5" y="2968">t2a4</text></g>
+<g id="t2a5" class="decision"><title>t2a5 &middot; Tu hermana Janice llama: anda cerca de Richie y quiere «hablar como hermanos».</title><rect x="629.5" y="2947" width="166" height="32" rx="7"/><text x="712.5" y="2968">t2a5</text></g>
+<g id="t2a6" class="decision"><title>t2a6 &middot; Paulie te advierte que Richie habla mal de ti en las mesas.</title><rect x="532.0" y="3022" width="166" height="32" rx="7"/><text x="615.0" y="3043">t2a6</text></g>
+<g id="t2a7" class="decision"><title>t2a7 &middot; Hay que fijar reglas del juego para que nadie se pase de listo.</title><rect x="434.5" y="3097" width="166" height="32" rx="7"/><text x="517.5" y="3118">t2a7</text></g>
+<g id="t2a8" class="decision"><title>t2a8 &middot; Silvio sugiere darle un trabajo sucio para probarlo.</title><rect x="629.5" y="3097" width="166" height="32" rx="7"/><text x="712.5" y="3118">t2a8</text></g>
+<g id="t2b1" class="decision"><title>t2b1 &middot; Janice llega de Seattle con nombre nuevo, filosofía zen y ganas de quedarse en tu casa.</title><rect x="532.0" y="3172" width="166" height="32" rx="7"/><text x="615.0" y="3193">t2b1</text></g>
+<g id="t2b2" class="decision"><title>t2b2 &middot; Janice se mete en el asunto de la herencia de Livia.</title><rect x="434.5" y="3247" width="166" height="32" rx="7"/><text x="517.5" y="3268">t2b2</text></g>
+<g id="t2b3" class="decision"><title>t2b3 &middot; Janice te acusa de egoísta. Tiene el don de lastimarte.</title><rect x="629.5" y="3247" width="166" height="32" rx="7"/><text x="712.5" y="3268">t2b3</text></g>
+<g id="t2b4" class="decision"><title>t2b4 &middot; Carmela no soporta a Janice y te lo dice con todas sus letras.</title><rect x="434.5" y="3322" width="166" height="32" rx="7"/><text x="517.5" y="3343">t2b4</text></g>
+<g id="t2b5" class="decision"><title>t2b5 &middot; Janice y Richie empiezan un romance que huele a problemas.</title><rect x="629.5" y="3322" width="166" height="32" rx="7"/><text x="712.5" y="3343">t2b5</text></g>
+<g id="t2b6" class="decision"><title>t2b6 &middot; Meadow pregunta quién es de verdad «tía Janice» y qué hay detrás de la familia.</title><rect x="532.0" y="3397" width="166" height="32" rx="7"/><text x="615.0" y="3418">t2b6</text></g>
+<g id="t2b7" class="decision"><title>t2b7 &middot; Melfi nota que tu familia te agota más que tus enemigos.</title><rect x="434.5" y="3472" width="166" height="32" rx="7"/><text x="517.5" y="3493">t2b7</text></g>
+<g id="t2b8" class="decision"><title>t2b8 &middot; Esa noche la casa está llena de tensión. Carmela te mira sin decir nada.</title><rect x="629.5" y="3472" width="166" height="32" rx="7"/><text x="712.5" y="3493">t2b8</text></g>
+<g id="t2c1" class="decision"><title>t2c1 &middot; Big Pussy vuelve de «vacaciones» en Puerto Rico, con dolor de espalda y pocas explicaciones.</title><rect x="532.0" y="3547" width="166" height="32" rx="7"/><text x="615.0" y="3568">t2c1</text></g>
+<g id="t2c2" class="decision"><title>t2c2 &middot; Pussy sonríe nervioso y cambia el tema.</title><rect x="434.5" y="3622" width="166" height="32" rx="7"/><text x="517.5" y="3643">t2c2</text></g>
+<g id="t2c3" class="decision"><title>t2c3 &middot; Silvio comenta que Pussy está raro. No lo mira a los ojos.</title><rect x="629.5" y="3622" width="166" height="32" rx="7"/><text x="712.5" y="3643">t2c3</text></g>
+<g id="t2c4" class="decision"><title>t2c4 &middot; Pussy jura lealtad con los ojos húmedos.</title><rect x="434.5" y="3697" width="166" height="32" rx="7"/><text x="517.5" y="3718">t2c4</text></g>
+<g id="t2c5" class="decision"><title>t2c5 &middot; Christopher dice haber visto a Pussy con un hombre en un auto gris.</title><rect x="629.5" y="3697" width="166" height="32" rx="7"/><text x="712.5" y="3718">t2c5</text></g>
+<g id="t2c6" class="decision"><title>t2c6 &middot; Paulie escucha rumores de micrófonos en el Bing.</title><rect x="532.0" y="3772" width="166" height="32" rx="7"/><text x="615.0" y="3793">t2c6</text></g>
+<g id="t2c7" class="decision"><title>t2c7 &middot; Esa noche no duermes pensando en tu amigo de toda la vida.</title><rect x="434.5" y="3847" width="166" height="32" rx="7"/><text x="517.5" y="3868">t2c7</text></g>
+<g id="t2c8" class="decision"><title>t2c8 &middot; Pussy te invita a pescar. Parece todo normal.</title><rect x="629.5" y="3847" width="166" height="32" rx="7"/><text x="712.5" y="3868">t2c8</text></g>
+<g id="t2d1" class="decision"><title>t2d1 &middot; Livia muere. Janice llora; tú sientes alivio y culpa al mismo tiempo.</title><rect x="532.0" y="3922" width="166" height="32" rx="7"/><text x="615.0" y="3943">t2d1</text></g>
+<g id="t2d2" class="decision"><title>t2d2 &middot; Junior y los viejos capos asisten al velorio. Todos te miran.</title><rect x="434.5" y="3997" width="166" height="32" rx="7"/><text x="517.5" y="4018">t2d2</text></g>
+<g id="t2d3" class="decision"><title>t2d3 &middot; Janice exige más dinero para «cerrar el ciclo» de su madre.</title><rect x="629.5" y="3997" width="166" height="32" rx="7"/><text x="712.5" y="4018">t2d3</text></g>
+<g id="t2d4" class="decision"><title>t2d4 &middot; En el velorio recuerdas cada golpe, cada frase de tu madre.</title><rect x="434.5" y="4072" width="166" height="32" rx="7"/><text x="517.5" y="4093">t2d4</text></g>
+<g id="t2d5" class="decision"><title>t2d5 &middot; Meadow te abraza con ternura.</title><rect x="629.5" y="4072" width="166" height="32" rx="7"/><text x="712.5" y="4093">t2d5</text></g>
+<g id="t2d6" class="decision"><title>t2d6 &middot; Carmela pregunta si de verdad estás bien.</title><rect x="532.0" y="4147" width="166" height="32" rx="7"/><text x="615.0" y="4168">t2d6</text></g>
+<g id="t2d7" class="decision"><title>t2d7 &middot; Esa noche visitas la tumba de Livia.</title><rect x="434.5" y="4222" width="166" height="32" rx="7"/><text x="517.5" y="4243">t2d7</text></g>
+<g id="t2d8" class="decision"><title>t2d8 &middot; El día después del funeral, la casa se siente distinta.</title><rect x="629.5" y="4222" width="166" height="32" rx="7"/><text x="712.5" y="4243">t2d8</text></g>
+<g id="t2e1" class="decision"><title>t2e1 &middot; [[pussy_sospecha:Tu intuición crece: ]][[!pussy_sospecha:Silvio trae una pista inquietante: ]]alguien de tu círculo se reúne con el FBI.</title><rect x="532.0" y="4297" width="166" height="32" rx="7"/><text x="615.0" y="4318">t2e1</text></g>
+<g id="t2e2" class="decision"><title>t2e2 &middot; Silvio revisa llamadas y recibos.</title><rect x="434.5" y="4372" width="166" height="32" rx="7"/><text x="517.5" y="4393">t2e2</text></g>
+<g id="t2e3" class="decision"><title>t2e3 &middot; Un agente del FBI te saluda en plena calle con una sonrisa demasiado cordial.</title><rect x="629.5" y="4372" width="166" height="32" rx="7"/><text x="712.5" y="4393">t2e3</text></g>
+<g id="t2e4" class="decision"><title>t2e4 &middot; Pussy actúa como siempre, pero sudas al verlo reír.</title><rect x="434.5" y="4447" width="166" height="32" rx="7"/><text x="517.5" y="4468">t2e4</text></g>
+<g id="t2e5" class="decision"><title>t2e5 &middot; Christopher sugiere eliminar sospechosos a ciegas.</title><rect x="629.5" y="4447" width="166" height="32" rx="7"/><text x="712.5" y="4468">t2e5</text></g>
+<g id="t2e6" class="decision"><title>t2e6 &middot; Esa noche sueñas con un pez que te habla con la voz de Pussy.</title><rect x="532.0" y="4522" width="166" height="32" rx="7"/><text x="615.0" y="4543">t2e6</text></g>
+<g id="t2e7" class="decision"><title>t2e7 &middot; Hay que decidir cómo proceder sin dañar tu posición.</title><rect x="434.5" y="4597" width="166" height="32" rx="7"/><text x="517.5" y="4618">t2e7</text></g>
+<g id="t2e8" class="decision"><title>t2e8 &middot; Paulie opina que lo más seguro es alejar a Pussy del negocio.</title><rect x="629.5" y="4597" width="166" height="32" rx="7"/><text x="712.5" y="4618">t2e8</text></g>
+<g id="t2z" class="check"><title>t2z &middot; </title><rect x="532.0" y="4672" width="166" height="32" rx="7"/><text x="615.0" y="4693">t2z</text></g>
+<g id="t2f1" class="decision"><title>t2f1 &middot; Estás con Pussy en un bote, en altamar. Silvio y Paulie te acompañan. Pussy sospecha que lo sabes todo.</title><rect x="434.5" y="4747" width="166" height="32" rx="7"/><text x="517.5" y="4768">t2f1</text></g>
+<g id="t2g1" class="decision"><title>t2g1 &middot; Todo parece normal. Pussy sigue siendo tu cómplice y ayuda con un cargamento nuevo.</title><rect x="629.5" y="4747" width="166" height="32" rx="7"/><text x="712.5" y="4768">t2g1</text></g>
+<g id="t2f2" class="decision"><title>t2f2 &middot; Pussy admite que lleva un micrófono. Está pálido.</title><rect x="239.5" y="4822" width="166" height="32" rx="7"/><text x="322.5" y="4843">t2f2</text></g>
+<g id="t2f3" class="decision"><title>t2f3 &middot; Pussy jura que es leal y llora.</title><rect x="434.5" y="4822" width="166" height="32" rx="7"/><text x="517.5" y="4843">t2f3</text></g>
+<g id="t2g2" class="decision"><title>t2g2 &middot; Pussy te trae una buena ganancia y una sonrisa demasiado grande.</title><rect x="629.5" y="4822" width="166" height="32" rx="7"/><text x="712.5" y="4843">t2g2</text></g>
+<g id="t2g3" class="decision"><title>t2g3 &middot; Silvio te cuenta que el negocio va bien, pero el barrio está raro.</title><rect x="824.5" y="4822" width="166" height="32" rx="7"/><text x="907.5" y="4843">t2g3</text></g>
+<g id="t2f4" class="decision"><title>t2f4 &middot; Pussy suplica por su familia.</title><rect x="239.5" y="4897" width="166" height="32" rx="7"/><text x="322.5" y="4918">t2f4</text></g>
+<g id="t2f5" class="decision"><title>t2f5 &middot; Paulie y Silvio te miran, esperando una orden.</title><rect x="434.5" y="4897" width="166" height="32" rx="7"/><text x="517.5" y="4918">t2f5</text></g>
+<g id="t2g4" class="decision"><title>t2g4 &middot; Paulie siente celos por la confianza que le tienes a Pussy.</title><rect x="629.5" y="4897" width="166" height="32" rx="7"/><text x="712.5" y="4918">t2g4</text></g>
+<g id="t2g5" class="decision"><title>t2g5 &middot; Christopher cuenta que lo siguieron unos agentes.</title><rect x="824.5" y="4897" width="166" height="32" rx="7"/><text x="907.5" y="4918">t2g5</text></g>
+<g id="t2f6" class="decision"><title>t2f6 &middot; Dudas. En tu cabeza, el pez del sueño te mira desde el agua.</title><rect x="337.0" y="4972" width="166" height="32" rx="7"/><text x="420.0" y="4993">t2f6</text></g>
+<g id="t2f7" class="decision"><title>t2f7 &middot; Todo termina rápido. [[pussy_muerto:Pussy no vuelve del bote.]] El mar queda en calma.</title><rect x="532.0" y="4972" width="166" height="32" rx="7"/><text x="615.0" y="4993">t2f7</text></g>
+<g id="t2g6" class="decision"><title>t2g6 &middot; Un cargamento se retrasa y los compradores se impacientan.</title><rect x="727.0" y="4972" width="166" height="32" rx="7"/><text x="810.0" y="4993">t2g6</text></g>
+<g id="t2f8" class="decision"><title>t2f8 &middot; La decisión se te escapa de las manos. Todos te miran.</title><rect x="337.0" y="5047" width="166" height="32" rx="7"/><text x="420.0" y="5068">t2f8</text></g>
+<g id="t2g7" class="decision"><title>t2g7 &middot; Esa noche Carmela te pregunta por qué vives con tanta tensión.</title><rect x="532.0" y="5047" width="166" height="32" rx="7"/><text x="615.0" y="5068">t2g7</text></g>
+<g id="t2g8" class="decision"><title>t2g8 &middot; En terapia hablas de la sensación de ser vigilado.</title><rect x="727.0" y="5047" width="166" height="32" rx="7"/><text x="810.0" y="5068">t2g8</text></g>
+<g id="t3a1" class="decision"><title>t3a1 &middot; Ralph Cifaretto genera dinero, pero es impredecible. Te propone un negocio inmobiliario de dudosa legalidad.</title><rect x="532.0" y="5122" width="166" height="32" rx="7"/><text x="615.0" y="5143">t3a1</text></g>
+<g id="t3a2" class="decision"><title>t3a2 &middot; Ralph presume ganancias y pide más libertad.</title><rect x="434.5" y="5197" width="166" height="32" rx="7"/><text x="517.5" y="5218">t3a2</text></g>
+<g id="t3a3" class="decision"><title>t3a3 &middot; Ralph se molesta y se va con aire ofendido.</title><rect x="629.5" y="5197" width="166" height="32" rx="7"/><text x="712.5" y="5218">t3a3</text></g>
+<g id="t3a4" class="decision"><title>t3a4 &middot; Ralph aguanta el golpe pero lo anota en su memoria.</title><rect x="434.5" y="5272" width="166" height="32" rx="7"/><text x="517.5" y="5293">t3a4</text></g>
+<g id="t3a5" class="decision"><title>t3a5 &middot; Silvio opina que Ralph es un buen soldado, pero cruel.</title><rect x="629.5" y="5272" width="166" height="32" rx="7"/><text x="712.5" y="5293">t3a5</text></g>
+<g id="t3a6" class="decision"><title>t3a6 &middot; Paulie se queja: «Ralph habla de ti a tus espaldas».</title><rect x="532.0" y="5347" width="166" height="32" rx="7"/><text x="615.0" y="5368">t3a6</text></g>
+<g id="t3a7" class="decision"><title>t3a7 &middot; Ralph te trae un regalo caro, con una sonrisa que no engaña a nadie.</title><rect x="434.5" y="5422" width="166" height="32" rx="7"/><text x="517.5" y="5443">t3a7</text></g>
+<g id="t3a8" class="decision"><title>t3a8 &middot; Ralph propone sumar a Christopher a un golpe arriesgado.</title><rect x="629.5" y="5422" width="166" height="32" rx="7"/><text x="712.5" y="5443">t3a8</text></g>
+<g id="t3b1" class="decision"><title>t3b1 &middot; Carmela te pregunta de dónde sale tanto dinero y por qué nunca hablas de nada importante.</title><rect x="532.0" y="5497" width="166" height="32" rx="7"/><text x="615.0" y="5518">t3b1</text></g>
+<g id="t3b2" class="decision"><title>t3b2 &middot; Carmela te acepta, pero con culpa: «vivo de eso, y lo sé».</title><rect x="434.5" y="5572" width="166" height="32" rx="7"/><text x="517.5" y="5593">t3b2</text></g>
+<g id="t3b3" class="decision"><title>t3b3 &middot; Carmela deja de hablarte durante dos días.</title><rect x="629.5" y="5572" width="166" height="32" rx="7"/><text x="712.5" y="5593">t3b3</text></g>
+<g id="t3b4" class="decision"><title>t3b4 &middot; Carmela sugiere ir a una cena con el padre de la parroquia.</title><rect x="434.5" y="5647" width="166" height="32" rx="7"/><text x="517.5" y="5668">t3b4</text></g>
+<g id="t3b5" class="decision"><title>t3b5 &middot; Meadow percibe la tensión y se encierra en su cuarto.</title><rect x="629.5" y="5647" width="166" height="32" rx="7"/><text x="712.5" y="5668">t3b5</text></g>
+<g id="t3b6" class="decision"><title>t3b6 &middot; Carmela pregunta por qué siempre llegas tarde.</title><rect x="532.0" y="5722" width="166" height="32" rx="7"/><text x="615.0" y="5743">t3b6</text></g>
+<g id="t3b7" class="decision"><title>t3b7 &middot; Una noche, Carmela te ve mirar el teléfono con culpa.</title><rect x="434.5" y="5797" width="166" height="32" rx="7"/><text x="517.5" y="5818">t3b7</text></g>
+<g id="t3b8" class="decision"><title>t3b8 &middot; Melfi te señala que huyes de la intimidad.</title><rect x="629.5" y="5797" width="166" height="32" rx="7"/><text x="712.5" y="5818">t3b8</text></g>
+<g id="t3c1" class="decision"><title>t3c1 &middot; Una noche en el Bing, Ralph pierde la paciencia con una bailarina llamada Tracee, que está embarazada.</title><rect x="532.0" y="5872" width="166" height="32" rx="7"/><text x="615.0" y="5893">t3c1</text></g>
+<g id="t3c2" class="decision"><title>t3c2 &middot; Ralph te desafía frente a todos: «No es tu problema».</title><rect x="434.5" y="5947" width="166" height="32" rx="7"/><text x="517.5" y="5968">t3c2</text></g>
+<g id="t3c3" class="decision"><title>t3c3 &middot; Silvio te susurra que Ralph se pasó de la raya.</title><rect x="629.5" y="5947" width="166" height="32" rx="7"/><text x="712.5" y="5968">t3c3</text></g>
+<g id="t3c4" class="decision"><title>t3c4 &middot; Ralph, rojo de rabia, se aleja prometiendo cobrarse la humillación.</title><rect x="434.5" y="6022" width="166" height="32" rx="7"/><text x="517.5" y="6043">t3c4</text></g>
+<g id="t3c5" class="decision"><title>t3c5 &middot; Al salir, ves a Tracee llorando en la calle.</title><rect x="629.5" y="6022" width="166" height="32" rx="7"/><text x="712.5" y="6043">t3c5</text></g>
+<g id="t3c6" class="decision"><title>t3c6 &middot; Al día siguiente, el ambiente en el Bing está cargado.</title><rect x="532.0" y="6097" width="166" height="32" rx="7"/><text x="615.0" y="6118">t3c6</text></g>
+<g id="t3c7" class="decision"><title>t3c7 &middot; Se enteran de que Tracee apareció muerta. Todos saben quién fue.</title><rect x="434.5" y="6172" width="166" height="32" rx="7"/><text x="517.5" y="6193">t3c7</text></g>
+<g id="t3c8" class="decision"><title>t3c8 &middot; Tracee desaparece sin dejar rastro. Las preguntas empiezan a llegar.</title><rect x="629.5" y="6172" width="166" height="32" rx="7"/><text x="712.5" y="6193">t3c8</text></g>
+<g id="t3d1" class="decision"><title>t3d1 &middot; Meadow trae a casa a Jackie Jr., hijo de un viejo amigo tuyo ya fallecido.</title><rect x="532.0" y="6247" width="166" height="32" rx="7"/><text x="615.0" y="6268">t3d1</text></g>
+<g id="t3d2" class="decision"><title>t3d2 &middot; Jackie Jr. pide trabajo «para tener su propio dinero».</title><rect x="434.5" y="6322" width="166" height="32" rx="7"/><text x="517.5" y="6343">t3d2</text></g>
+<g id="t3d3" class="decision"><title>t3d3 &middot; Meadow te reprocha tu frialdad.</title><rect x="629.5" y="6322" width="166" height="32" rx="7"/><text x="712.5" y="6343">t3d3</text></g>
+<g id="t3d4" class="decision"><title>t3d4 &middot; Christopher lo ve crecer en el ambiente y lo previene del peligro.</title><rect x="434.5" y="6397" width="166" height="32" rx="7"/><text x="517.5" y="6418">t3d4</text></g>
+<g id="t3d5" class="decision"><title>t3d5 &middot; Carmela te ruega que lo alejes de los negocios turbios.</title><rect x="629.5" y="6397" width="166" height="32" rx="7"/><text x="712.5" y="6418">t3d5</text></g>
+<g id="t3d6" class="decision"><title>t3d6 &middot; Jackie Jr. frecuenta el Bing, cada vez más imprudente.</title><rect x="532.0" y="6472" width="166" height="32" rx="7"/><text x="615.0" y="6493">t3d6</text></g>
+<g id="t3d7" class="decision"><title>t3d7 &middot; Meadow te pide que no lo trates como a un soldado.</title><rect x="434.5" y="6547" width="166" height="32" rx="7"/><text x="517.5" y="6568">t3d7</text></g>
+<g id="t3d8" class="decision"><title>t3d8 &middot; A.J. te mira discutir con Meadow y se encierra en su cuarto.</title><rect x="629.5" y="6547" width="166" height="32" rx="7"/><text x="712.5" y="6568">t3d8</text></g>
+<g id="t3e1" class="decision"><title>t3e1 &middot; Furio, tu hombre de confianza recién llegado de Italia, ayuda a Carmela con unos arreglos en casa.</title><rect x="532.0" y="6622" width="166" height="32" rx="7"/><text x="615.0" y="6643">t3e1</text></g>
+<g id="t3e2" class="decision"><title>t3e2 &middot; Furio y Carmela hablan en la cocina en voz baja y se ríen.</title><rect x="434.5" y="6697" width="166" height="32" rx="7"/><text x="517.5" y="6718">t3e2</text></g>
+<g id="t3e3" class="decision"><title>t3e3 &middot; Carmela te reclama que no confíes en nadie.</title><rect x="629.5" y="6697" width="166" height="32" rx="7"/><text x="712.5" y="6718">t3e3</text></g>
+<g id="t3e4" class="decision"><title>t3e4 &middot; Notas la mirada que se cruzan. Los celos te queman.</title><rect x="434.5" y="6772" width="166" height="32" rx="7"/><text x="517.5" y="6793">t3e4</text></g>
+<g id="t3e5" class="decision"><title>t3e5 &middot; Furio baja la mirada y se disculpa de inmediato.</title><rect x="629.5" y="6772" width="166" height="32" rx="7"/><text x="712.5" y="6793">t3e5</text></g>
+<g id="t3e6" class="decision"><title>t3e6 &middot; Carmela confiesa que se siente sola desde hace años.</title><rect x="532.0" y="6847" width="166" height="32" rx="7"/><text x="615.0" y="6868">t3e6</text></g>
+<g id="t3e7" class="decision"><title>t3e7 &middot; Furio te pide permiso para volver a Italia: «necesito alejarme».</title><rect x="434.5" y="6922" width="166" height="32" rx="7"/><text x="517.5" y="6943">t3e7</text></g>
+<g id="t3e8" class="decision"><title>t3e8 &middot; Carmela te dice: «Algo en mí se apagó».</title><rect x="629.5" y="6922" width="166" height="32" rx="7"/><text x="712.5" y="6943">t3e8</text></g>
+<g id="t3f1" class="decision"><title>t3f1 &middot; Ralph te reta en la carnicería. [[tracee_vengada:Aún recuerda tu humillación.]] [[tracee_encubierta:Sabe que lo cubriste.]] Quiere más poder.</title><rect x="532.0" y="6997" width="166" height="32" rx="7"/><text x="615.0" y="7018">t3f1</text></g>
+<g id="t3f2" class="decision"><title>t3f2 &middot; Ralph exige un porcentaje mayor del negocio inmobiliario.</title><rect x="434.5" y="7072" width="166" height="32" rx="7"/><text x="517.5" y="7093">t3f2</text></g>
+<g id="t3f3" class="decision"><title>t3f3 &middot; Ralph hace como si te obedeciera, pero la tensión se siente en cada gesto.</title><rect x="629.5" y="7072" width="166" height="32" rx="7"/><text x="712.5" y="7093">t3f3</text></g>
+<g id="t3f4" class="decision"><title>t3f4 &middot; Silvio te advierte que dar tanto a Ralph abre la puerta a más exigencias.</title><rect x="434.5" y="7147" width="166" height="32" rx="7"/><text x="517.5" y="7168">t3f4</text></g>
+<g id="t3f5" class="decision"><title>t3f5 &middot; Paulie se ofrece a «ocuparse» de Ralph si hace falta.</title><rect x="629.5" y="7147" width="166" height="32" rx="7"/><text x="712.5" y="7168">t3f5</text></g>
+<g id="t3f6" class="decision"><title>t3f6 &middot; Ralph te hace un chiste de mal gusto sobre tu terapia.</title><rect x="532.0" y="7222" width="166" height="32" rx="7"/><text x="615.0" y="7243">t3f6</text></g>
+<g id="t3f7" class="decision"><title>t3f7 &middot; Llegas a casa agotado. Carmela y tú apenas se miran.</title><rect x="434.5" y="7297" width="166" height="32" rx="7"/><text x="517.5" y="7318">t3f7</text></g>
+<g id="t3f8" class="decision"><title>t3f8 &middot; En terapia te das cuenta de cuánta rabia llevas dentro.</title><rect x="629.5" y="7297" width="166" height="32" rx="7"/><text x="712.5" y="7318">t3f8</text></g>
+<g id="t4a1" class="decision"><title>t4a1 &middot; Carmela descubre pruebas de tus infidelidades. [[carmela_distante:Ya estaba herida desde hace tiempo. ]]Te espera con las maletas hechas.</title><rect x="532.0" y="7372" width="166" height="32" rx="7"/><text x="615.0" y="7393">t4a1</text></g>
+<g id="t4a2" class="decision"><title>t4a2 &middot; Carmela te exige que dejes la casa. Su voz tiembla, pero no cede.</title><rect x="434.5" y="7447" width="166" height="32" rx="7"/><text x="517.5" y="7468">t4a2</text></g>
+<g id="t4a3" class="decision"><title>t4a3 &middot; Carmela te mira con dureza: «Ya no te creo nada».</title><rect x="629.5" y="7447" width="166" height="32" rx="7"/><text x="712.5" y="7468">t4a3</text></g>
+<g id="t4a4" class="decision"><title>t4a4 &middot; Meadow te llama llorando: sabe todo y no quiere verte por un tiempo.</title><rect x="434.5" y="7522" width="166" height="32" rx="7"/><text x="517.5" y="7543">t4a4</text></g>
+<g id="t4a5" class="decision"><title>t4a5 &middot; A.J. escucha la discusión desde las escaleras, pálido y callado.</title><rect x="629.5" y="7522" width="166" height="32" rx="7"/><text x="712.5" y="7543">t4a5</text></g>
+<g id="t4a6" class="decision"><title>t4a6 &middot; Carmela te entrega los papeles de una separación formal.</title><rect x="532.0" y="7597" width="166" height="32" rx="7"/><text x="615.0" y="7618">t4a6</text></g>
+<g id="t4a7" class="decision"><title>t4a7 &middot; Melfi te pregunta por qué sabotearías lo que más quieres.</title><rect x="434.5" y="7672" width="166" height="32" rx="7"/><text x="517.5" y="7693">t4a7</text></g>
+<g id="t4a8" class="decision"><title>t4a8 &middot; Silvio te acompaña a beber, sin decir nada.</title><rect x="629.5" y="7672" width="166" height="32" rx="7"/><text x="712.5" y="7693">t4a8</text></g>
+<g id="t4b1" class="decision"><title>t4b1 &middot; [[carmela_separada:Vives solo en una casa que no se siente tuya. ]]Cada ruido te recuerda lo vacío que está todo.</title><rect x="532.0" y="7747" width="166" height="32" rx="7"/><text x="615.0" y="7768">t4b1</text></g>
+<g id="t4b2" class="decision"><title>t4b2 &middot; En la calle te cruzas con una antigua amiga que te sonríe con intención.</title><rect x="434.5" y="7822" width="166" height="32" rx="7"/><text x="517.5" y="7843">t4b2</text></g>
+<g id="t4b3" class="decision"><title>t4b3 &middot; Llama Paulie para pedirte un favor a medianoche.</title><rect x="629.5" y="7822" width="166" height="32" rx="7"/><text x="712.5" y="7843">t4b3</text></g>
+<g id="t4b4" class="decision"><title>t4b4 &middot; Meadow te escribe un mensaje breve y distante.</title><rect x="434.5" y="7897" width="166" height="32" rx="7"/><text x="517.5" y="7918">t4b4</text></g>
+<g id="t4b5" class="decision"><title>t4b5 &middot; Carmela te pide que mantengas la distancia, pero se la nota debilitada.</title><rect x="629.5" y="7897" width="166" height="32" rx="7"/><text x="712.5" y="7918">t4b5</text></g>
+<g id="t4b6" class="decision"><title>t4b6 &middot; A.J. te pide dinero para unas cosas de la escuela y se le nota la tristeza.</title><rect x="532.0" y="7972" width="166" height="32" rx="7"/><text x="615.0" y="7993">t4b6</text></g>
+<g id="t4b7" class="decision"><title>t4b7 &middot; Melfi te pregunta si crees que mereces perdón.</title><rect x="434.5" y="8047" width="166" height="32" rx="7"/><text x="517.5" y="8068">t4b7</text></g>
+<g id="t4b8" class="decision"><title>t4b8 &middot; Silvio te recuerda que los negocios no se detienen por tu vida personal.</title><rect x="629.5" y="8047" width="166" height="32" rx="7"/><text x="712.5" y="8068">t4b8</text></g>
+<g id="t4c1" class="decision"><title>t4c1 &middot; Ralph compra un caballo de carreras, Pie-O-My, y presume de él ante todos.</title><rect x="532.0" y="8122" width="166" height="32" rx="7"/><text x="615.0" y="8143">t4c1</text></g>
+<g id="t4c2" class="decision"><title>t4c2 &middot; Ralph te invita a ver entrenar al caballo y te cuenta que lo quiere como a un hijo.</title><rect x="434.5" y="8197" width="166" height="32" rx="7"/><text x="517.5" y="8218">t4c2</text></g>
+<g id="t4c3" class="decision"><title>t4c3 &middot; Ralph se pone a la defensiva: «No te metas con lo que es mío».</title><rect x="629.5" y="8197" width="166" height="32" rx="7"/><text x="712.5" y="8218">t4c3</text></g>
+<g id="t4c4" class="decision"><title>t4c4 &middot; Ves al caballo correr: es hermoso y fuerte.</title><rect x="434.5" y="8272" width="166" height="32" rx="7"/><text x="517.5" y="8293">t4c4</text></g>
+<g id="t4c5" class="decision"><title>t4c5 &middot; Silvio te cuenta que Ralph habla mal de ti y de Carmela.</title><rect x="629.5" y="8272" width="166" height="32" rx="7"/><text x="712.5" y="8293">t4c5</text></g>
+<g id="t4c6" class="decision"><title>t4c6 &middot; Ralph sube la apuesta con un negocio ilegal en torno al caballo.</title><rect x="532.0" y="8347" width="166" height="32" rx="7"/><text x="615.0" y="8368">t4c6</text></g>
+<g id="t4c7" class="decision"><title>t4c7 &middot; Un incendio misterioso mata al caballo. Nadie sabe quién fue. [[ralph_enemigo:Ralph te mira con odio.]]</title><rect x="434.5" y="8422" width="166" height="32" rx="7"/><text x="517.5" y="8443">t4c7</text></g>
+<g id="t4c8" class="decision"><title>t4c8 &middot; Ralph sospecha de ti sin pruebas, y se le nota el dolor.</title><rect x="629.5" y="8422" width="166" height="32" rx="7"/><text x="712.5" y="8443">t4c8</text></g>
+<g id="t4d1" class="decision"><title>t4d1 &middot; Ralph llega al Bing de pésimo humor y lanza un insulto sobre ti y Carmela frente a todos.</title><rect x="532.0" y="8497" width="166" height="32" rx="7"/><text x="615.0" y="8518">t4d1</text></g>
+<g id="t4d2" class="decision"><title>t4d2 &middot; Ralph repite la frase, más despacio.</title><rect x="434.5" y="8572" width="166" height="32" rx="7"/><text x="517.5" y="8593">t4d2</text></g>
+<g id="t4d3" class="decision"><title>t4d3 &middot; Silvio y Paulie intercambian miradas: esperaban otra reacción.</title><rect x="629.5" y="8572" width="166" height="32" rx="7"/><text x="712.5" y="8593">t4d3</text></g>
+<g id="t4d4" class="decision"><title>t4d4 &middot; Ralph cae, pero se levanta con una sonrisa torcida.</title><rect x="434.5" y="8647" width="166" height="32" rx="7"/><text x="517.5" y="8668">t4d4</text></g>
+<g id="t4d5" class="decision"><title>t4d5 &middot; Paulie te ofrece un trago y una opinión que no pediste.</title><rect x="629.5" y="8647" width="166" height="32" rx="7"/><text x="712.5" y="8668">t4d5</text></g>
+<g id="t4d6" class="decision"><title>t4d6 &middot; Todos en el Bing miran sin respirar.</title><rect x="532.0" y="8722" width="166" height="32" rx="7"/><text x="615.0" y="8743">t4d6</text></g>
+<g id="t4d7" class="decision"><title>t4d7 &middot; Le cuentas a Melfi lo que pasó en el Bing. Ella te mira con seriedad.</title><rect x="434.5" y="8797" width="166" height="32" rx="7"/><text x="517.5" y="8818">t4d7</text></g>
+<g id="t4d8" class="decision"><title>t4d8 &middot; Carmela se entera por otros de lo ocurrido y te llama preocupada.</title><rect x="629.5" y="8797" width="166" height="32" rx="7"/><text x="712.5" y="8818">t4d8</text></g>
+<g id="t4e1" class="decision"><title>t4e1 &middot; Ralph pide hablar contigo a solas. Está tenso, pero sereno.</title><rect x="532.0" y="8872" width="166" height="32" rx="7"/><text x="615.0" y="8893">t4e1</text></g>
+<g id="t4e2" class="decision"><title>t4e2 &middot; Ralph te dice que los dos se pasaron y que podrían empezar de cero.</title><rect x="434.5" y="8947" width="166" height="32" rx="7"/><text x="517.5" y="8968">t4e2</text></g>
+<g id="t4e3" class="decision"><title>t4e3 &middot; Silvio te cubre mientras Ralph habla. La tensión es insoportable.</title><rect x="629.5" y="8947" width="166" height="32" rx="7"/><text x="712.5" y="8968">t4e3</text></g>
+<g id="t4e4" class="decision"><title>t4e4 &middot; Ralph sonríe y sugiere repartir el negocio.</title><rect x="434.5" y="9022" width="166" height="32" rx="7"/><text x="517.5" y="9043">t4e4</text></g>
+<g id="t4e5" class="decision"><title>t4e5 &middot; Ralph hace un comentario sobre tus hijos. Algo se rompe dentro de ti.</title><rect x="629.5" y="9022" width="166" height="32" rx="7"/><text x="712.5" y="9043">t4e5</text></g>
+<g id="t4e6" class="decision"><title>t4e6 &middot; La conversación se hace más áspera.</title><rect x="532.0" y="9097" width="166" height="32" rx="7"/><text x="615.0" y="9118">t4e6</text></g>
+<g id="t4e7" class="decision"><title>t4e7 &middot; Es el momento de decidir cómo termina esto.</title><rect x="434.5" y="9172" width="166" height="32" rx="7"/><text x="517.5" y="9193">t4e7</text></g>
+<g id="t4e8" class="decision"><title>t4e8 &middot; La pelea estalla en la carnicería. Todo ocurre muy rápido.</title><rect x="629.5" y="9172" width="166" height="32" rx="7"/><text x="712.5" y="9193">t4e8</text></g>
+<g id="t5a1" class="decision"><title>t5a1 &middot; Tony Blundetto, tu primo, sale de la cárcel tras años de condena. Quiere empezar una vida limpia.</title><rect x="532.0" y="9247" width="166" height="32" rx="7"/><text x="615.0" y="9268">t5a1</text></g>
+<g id="t5a2" class="decision"><title>t5a2 &middot; Tony B te agradece y te cuenta lo que vivió en prisión.</title><rect x="434.5" y="9322" width="166" height="32" rx="7"/><text x="517.5" y="9343">t5a2</text></g>
+<g id="t5a3" class="decision"><title>t5a3 &middot; Tony B percibe tu desconfianza y se encoge de hombros.</title><rect x="629.5" y="9322" width="166" height="32" rx="7"/><text x="712.5" y="9343">t5a3</text></g>
+<g id="t5a4" class="decision"><title>t5a4 &middot; Tony B se emociona al ver tu confianza.</title><rect x="434.5" y="9397" width="166" height="32" rx="7"/><text x="517.5" y="9418">t5a4</text></g>
+<g id="t5a5" class="decision"><title>t5a5 &middot; Silvio te advierte que Tony B es demasiado impulsivo.</title><rect x="629.5" y="9397" width="166" height="32" rx="7"/><text x="712.5" y="9418">t5a5</text></g>
+<g id="t5a6" class="decision"><title>t5a6 &middot; Carmela, en la distancia, te pregunta si la historia va a repetirse con tu primo.</title><rect x="532.0" y="9472" width="166" height="32" rx="7"/><text x="615.0" y="9493">t5a6</text></g>
+<g id="t5a7" class="decision"><title>t5a7 &middot; Paulie opina que Tony B es peligroso. Hay desconfianza en el aire.</title><rect x="434.5" y="9547" width="166" height="32" rx="7"/><text x="517.5" y="9568">t5a7</text></g>
+<g id="t5a8" class="decision"><title>t5a8 &middot; Silvio te recuerda que los problemas del pasado siempre vuelven.</title><rect x="629.5" y="9547" width="166" height="32" rx="7"/><text x="712.5" y="9568">t5a8</text></g>
+<g id="t5b1" class="decision"><title>t5b1 &middot; Tony B, aburrido de su trabajo legal, propone un robo en el puerto: «solo una vez».</title><rect x="532.0" y="9622" width="166" height="32" rx="7"/><text x="615.0" y="9643">t5b1</text></g>
+<g id="t5b2" class="decision"><title>t5b2 &middot; Tony B insiste en que no puede vivir de salarios miserables.</title><rect x="434.5" y="9697" width="166" height="32" rx="7"/><text x="517.5" y="9718">t5b2</text></g>
+<g id="t5b3" class="decision"><title>t5b3 &middot; Los detalles del plan son audaces y arriesgados.</title><rect x="629.5" y="9697" width="166" height="32" rx="7"/><text x="712.5" y="9718">t5b3</text></g>
+<g id="t5b4" class="decision"><title>t5b4 &middot; Tony B acepta el dinero pero mira hacia otro lado.</title><rect x="434.5" y="9772" width="166" height="32" rx="7"/><text x="517.5" y="9793">t5b4</text></g>
+<g id="t5b5" class="decision"><title>t5b5 &middot; Silvio te trae noticias de un robo a gente de Phil Leotardo.</title><rect x="629.5" y="9772" width="166" height="32" rx="7"/><text x="712.5" y="9793">t5b5</text></g>
+<g id="t5b6" class="decision"><title>t5b6 &middot; El golpe sale casi bien, pero muere un hombre de Phil.</title><rect x="532.0" y="9847" width="166" height="32" rx="7"/><text x="615.0" y="9868">t5b6</text></g>
+<g id="t5b7" class="decision"><title>t5b7 &middot; Phil exige una explicación por la muerte de uno de los suyos.</title><rect x="434.5" y="9922" width="166" height="32" rx="7"/><text x="517.5" y="9943">t5b7</text></g>
+<g id="t5b8" class="decision"><title>t5b8 &middot; Phil te lanza una advertencia con frialdad.</title><rect x="629.5" y="9922" width="166" height="32" rx="7"/><text x="712.5" y="9943">t5b8</text></g>
+<g id="t5c1" class="decision"><title>t5c1 &middot; Adriana se muestra nerviosa en el Bing: Christopher y ella viven bajo presión constante.</title><rect x="532.0" y="9997" width="166" height="32" rx="7"/><text x="615.0" y="10018">t5c1</text></g>
+<g id="t5c2" class="decision"><title>t5c2 &middot; Adriana evita explicar sus llamadas y sus salidas.</title><rect x="434.5" y="10072" width="166" height="32" rx="7"/><text x="517.5" y="10093">t5c2</text></g>
+<g id="t5c3" class="decision"><title>t5c3 &middot; Christopher te cuenta que Adriana está «rara», pero no quiere hablar.</title><rect x="629.5" y="10072" width="166" height="32" rx="7"/><text x="712.5" y="10093">t5c3</text></g>
+<g id="t5c4" class="decision"><title>t5c4 &middot; Adriana rompe a llorar y admite que le tienen miedo, sin decir más.</title><rect x="434.5" y="10147" width="166" height="32" rx="7"/><text x="517.5" y="10168">t5c4</text></g>
+<g id="t5c5" class="decision"><title>t5c5 &middot; Un agente del FBI te aborda: ofrece protección y una salida si colaboras.</title><rect x="629.5" y="10147" width="166" height="32" rx="7"/><text x="712.5" y="10168">t5c5</text></g>
+<g id="t5c6" class="decision"><title>t5c6 &middot; Silvio ha oído que alguien filtra información desde adentro.</title><rect x="532.0" y="10222" width="166" height="32" rx="7"/><text x="615.0" y="10243">t5c6</text></g>
+<g id="t5c7" class="decision"><title>t5c7 &middot; Melfi escucha tu angustia por los traidores. Te pregunta qué buscas realmente.</title><rect x="434.5" y="10297" width="166" height="32" rx="7"/><text x="517.5" y="10318">t5c7</text></g>
+<g id="t5c8" class="decision"><title>t5c8 &middot; Esa noche piensas en que todos a tu alrededor ocultan algo.</title><rect x="629.5" y="10297" width="166" height="32" rx="7"/><text x="712.5" y="10318">t5c8</text></g>
+<g id="t5d1" class="decision"><title>t5d1 &middot; Christopher vuelve a consumir. Llega tarde, nervioso y sudoroso.</title><rect x="532.0" y="10372" width="166" height="32" rx="7"/><text x="615.0" y="10393">t5d1</text></g>
+<g id="t5d2" class="decision"><title>t5d2 &middot; Christopher acepta ir, pero exige que Adriana se quede cerca.</title><rect x="434.5" y="10447" width="166" height="32" rx="7"/><text x="517.5" y="10468">t5d2</text></g>
+<g id="t5d3" class="decision"><title>t5d3 &middot; Christopher se enfurece y rompe una botella contra la pared.</title><rect x="629.5" y="10447" width="166" height="32" rx="7"/><text x="712.5" y="10468">t5d3</text></g>
+<g id="t5d4" class="decision"><title>t5d4 &middot; Adriana sonríe agradecida, pero se le nota el miedo.</title><rect x="434.5" y="10522" width="166" height="32" rx="7"/><text x="517.5" y="10543">t5d4</text></g>
+<g id="t5d5" class="decision"><title>t5d5 &middot; Silvio avisa que Christopher habló de más estando drogado.</title><rect x="629.5" y="10522" width="166" height="32" rx="7"/><text x="712.5" y="10543">t5d5</text></g>
+<g id="t5d6" class="decision"><title>t5d6 &middot; Paulie se burla de Christopher y la tensión sube.</title><rect x="532.0" y="10597" width="166" height="32" rx="7"/><text x="615.0" y="10618">t5d6</text></g>
+<g id="t5d7" class="decision"><title>t5d7 &middot; Esa noche, solo, piensas qué tan frágil es la lealtad.</title><rect x="434.5" y="10672" width="166" height="32" rx="7"/><text x="517.5" y="10693">t5d7</text></g>
+<g id="t5d8" class="decision"><title>t5d8 &middot; Conduces sin rumbo mientras el pasado te alcanza.</title><rect x="629.5" y="10672" width="166" height="32" rx="7"/><text x="712.5" y="10693">t5d8</text></g>
+<g id="t5z" class="check"><title>t5z &middot; </title><rect x="532.0" y="10747" width="166" height="32" rx="7"/><text x="615.0" y="10768">t5z</text></g>
+<g id="t5e1" class="decision"><title>t5e1 &middot; Descubres que Adriana colabora con el FBI desde hace tiempo. Está acorralada y asustada.</title><rect x="434.5" y="10822" width="166" height="32" rx="7"/><text x="517.5" y="10843">t5e1</text></g>
+<g id="t5g1" class="decision"><title>t5g1 &middot; Christopher te cuenta que escribe un guion de cine sobre mafiosos. Presume de un estreno cercano.</title><rect x="629.5" y="10822" width="166" height="32" rx="7"/><text x="712.5" y="10843">t5g1</text></g>
+<g id="t5e2" class="decision"><title>t5e2 &middot; Adriana te suplica que no la lastimes: «Me obligaron».</title><rect x="239.5" y="10897" width="166" height="32" rx="7"/><text x="322.5" y="10918">t5e2</text></g>
+<g id="t5e3" class="decision"><title>t5e3 &middot; Christopher se quiebra al saberlo y jura vengarse.</title><rect x="434.5" y="10897" width="166" height="32" rx="7"/><text x="517.5" y="10918">t5e3</text></g>
+<g id="t5g2" class="decision"><title>t5g2 &middot; Christopher te pide dinero para filmar.</title><rect x="629.5" y="10897" width="166" height="32" rx="7"/><text x="712.5" y="10918">t5g2</text></g>
+<g id="t5g3" class="decision"><title>t5g3 &middot; Christopher se siente humillado y se va.</title><rect x="824.5" y="10897" width="166" height="32" rx="7"/><text x="907.5" y="10918">t5g3</text></g>
+<g id="t5e4" class="decision"><title>t5e4 &middot; Adriana te ofrece información del FBI a cambio de su vida.</title><rect x="239.5" y="10972" width="166" height="32" rx="7"/><text x="322.5" y="10993">t5e4</text></g>
+<g id="t5e5" class="decision"><title>t5e5 &middot; Silvio te recuerda que tu posición depende de dar ejemplo.</title><rect x="434.5" y="10972" width="166" height="32" rx="7"/><text x="517.5" y="10993">t5e5</text></g>
+<g id="t5g4" class="decision"><title>t5g4 &middot; Paulie te advierte que Christopher habla demasiado de sus negocios.</title><rect x="629.5" y="10972" width="166" height="32" rx="7"/><text x="712.5" y="10993">t5g4</text></g>
+<g id="t5g5" class="decision"><title>t5g5 &middot; Silvio te cuenta que la gente se burla del guion en el Bing.</title><rect x="824.5" y="10972" width="166" height="32" rx="7"/><text x="907.5" y="10993">t5g5</text></g>
+<g id="t5e6" class="decision"><title>t5e6 &middot; Christopher y Adriana discuten a gritos en la distancia.</title><rect x="434.5" y="11047" width="166" height="32" rx="7"/><text x="517.5" y="11068">t5e6</text></g>
+<g id="t5g6" class="decision"><title>t5g6 &middot; Christopher cae otra vez en las drogas.</title><rect x="629.5" y="11047" width="166" height="32" rx="7"/><text x="712.5" y="11068">t5g6</text></g>
+<g id="t5e7" class="decision"><title>t5e7 &middot; La decisión final te corresponde, y lo sabes.</title><rect x="239.5" y="11122" width="166" height="32" rx="7"/><text x="322.5" y="11143">t5e7</text></g>
+<g id="t5e8" class="decision"><title>t5e8 &middot; El tiempo se agota para ella y para ti.</title><rect x="434.5" y="11122" width="166" height="32" rx="7"/><text x="517.5" y="11143">t5e8</text></g>
+<g id="t5g7" class="decision"><title>t5g7 &middot; Carmela te cuenta que Christopher le pidió un consejo sobre su vida.</title><rect x="629.5" y="11122" width="166" height="32" rx="7"/><text x="712.5" y="11143">t5g7</text></g>
+<g id="t5g8" class="decision"><title>t5g8 &middot; Melfi te hace ver cuánto de tu rabia se dirige contra los más débiles.</title><rect x="824.5" y="11122" width="166" height="32" rx="7"/><text x="907.5" y="11143">t5g8</text></g>
+<g id="t5f1" class="decision"><title>t5f1 &middot; Tony B mató a un hombre de Phil y la tregua pende de un hilo. Phil exige que te encargues de tu primo.</title><rect x="532.0" y="11197" width="166" height="32" rx="7"/><text x="615.0" y="11218">t5f1</text></g>
+<g id="t5f2" class="decision"><title>t5f2 &middot; Tony B llega a la cita con los hombros caídos. Sabe a qué vino.</title><rect x="434.5" y="11272" width="166" height="32" rx="7"/><text x="517.5" y="11293">t5f2</text></g>
+<g id="t5f3" class="decision"><title>t5f3 &middot; Silvio regresa con malas noticias: Tony B huyó.</title><rect x="629.5" y="11272" width="166" height="32" rx="7"/><text x="712.5" y="11293">t5f3</text></g>
+<g id="t5f4" class="decision"><title>t5f4 &middot; Tony B se justifica: «Nadie me dio otra oportunidad».</title><rect x="434.5" y="11347" width="166" height="32" rx="7"/><text x="517.5" y="11368">t5f4</text></g>
+<g id="t5f5" class="decision"><title>t5f5 &middot; Tony B se arma, la escena está al borde de explotar.</title><rect x="629.5" y="11347" width="166" height="32" rx="7"/><text x="712.5" y="11368">t5f5</text></g>
+<g id="t5f6" class="decision"><title>t5f6 &middot; Phil llama impaciente: «¿Ya está resuelto?».</title><rect x="532.0" y="11422" width="166" height="32" rx="7"/><text x="615.0" y="11443">t5f6</text></g>
+<g id="t5f7" class="decision"><title>t5f7 &middot; Ya no hay marcha atrás. Todos esperan tu movimiento.</title><rect x="434.5" y="11497" width="166" height="32" rx="7"/><text x="517.5" y="11518">t5f7</text></g>
+<g id="t5f8" class="decision"><title>t5f8 &middot; El silencio pesa en el bosque.</title><rect x="629.5" y="11497" width="166" height="32" rx="7"/><text x="712.5" y="11518">t5f8</text></g>
+<g id="t6a1" class="decision"><title>t6a1 &middot; Tu tío Junior, ya con demencia, te recibe sin reconocerte del todo. [[junior_enemigo:Bajo la confusión sigue vivo su viejo rencor.]]</title><rect x="532.0" y="11572" width="166" height="32" rx="7"/><text x="615.0" y="11593">t6a1</text></g>
+<g id="t6a2" class="decision"><title>t6a2 &middot; Junior pregunta por Livia como si siguiera viva.</title><rect x="434.5" y="11647" width="166" height="32" rx="7"/><text x="517.5" y="11668">t6a2</text></g>
+<g id="t6a3" class="decision"><title>t6a3 &middot; Junior se asusta al verte alzar la voz.</title><rect x="629.5" y="11647" width="166" height="32" rx="7"/><text x="712.5" y="11668">t6a3</text></g>
+<g id="t6a4" class="decision"><title>t6a4 &middot; Junior sonríe, perdido en su mundo.</title><rect x="434.5" y="11722" width="166" height="32" rx="7"/><text x="517.5" y="11743">t6a4</text></g>
+<g id="t6a5" class="decision"><title>t6a5 &middot; Tu escolta espera afuera. Estás a solas con él.</title><rect x="629.5" y="11722" width="166" height="32" rx="7"/><text x="712.5" y="11743">t6a5</text></g>
+<g id="t6a6" class="decision"><title>t6a6 &middot; Junior te clava la mirada con una lucidez repentina.</title><rect x="532.0" y="11797" width="166" height="32" rx="7"/><text x="615.0" y="11818">t6a6</text></g>
+<g id="t6a7" class="decision"><title>t6a7 &middot; Un estruendo. Sientes un golpe en el pecho y el suelo te llega al rostro.</title><rect x="434.5" y="11872" width="166" height="32" rx="7"/><text x="517.5" y="11893">t6a7</text></g>
+<g id="t6a8" class="decision"><title>t6a8 &middot; Un disparo seco. El aire se llena de gritos.</title><rect x="629.5" y="11872" width="166" height="32" rx="7"/><text x="712.5" y="11893">t6a8</text></g>
+<g id="t6b1" class="decision"><title>t6b1 &middot; En coma, sueñas que eres Kevin Finnerty, un vendedor perdido en un hotel de California con la maleta equivocada.</title><rect x="532.0" y="11947" width="166" height="32" rx="7"/><text x="615.0" y="11968">t6b1</text></g>
+<g id="t6b2" class="decision"><title>t6b2 &middot; Un hombre vestido como monje te ofrece pistas sobre un secreto que no entiendes.</title><rect x="434.5" y="12022" width="166" height="32" rx="7"/><text x="517.5" y="12043">t6b2</text></g>
+<g id="t6b3" class="decision"><title>t6b3 &middot; Marcas un número desde el teléfono del hotel. La voz de Carmela suena lejana.</title><rect x="629.5" y="12022" width="166" height="32" rx="7"/><text x="712.5" y="12043">t6b3</text></g>
+<g id="t6b4" class="decision"><title>t6b4 &middot; El monje te pregunta si estás dispuesto a soltar la maleta.</title><rect x="434.5" y="12097" width="166" height="32" rx="7"/><text x="517.5" y="12118">t6b4</text></g>
+<g id="t6b5" class="decision"><title>t6b5 &middot; Entras a un bar a beber algo y todo se siente irreal.</title><rect x="629.5" y="12097" width="166" height="32" rx="7"/><text x="712.5" y="12118">t6b5</text></g>
+<g id="t6b6" class="decision"><title>t6b6 &middot; Ves una puerta con luz brillante al fondo del pasillo.</title><rect x="532.0" y="12172" width="166" height="32" rx="7"/><text x="615.0" y="12193">t6b6</text></g>
+<g id="t6b7" class="decision"><title>t6b7 &middot; Una voz que reconoces te llama por tu nombre real.</title><rect x="434.5" y="12247" width="166" height="32" rx="7"/><text x="517.5" y="12268">t6b7</text></g>
+<g id="t6b8" class="decision"><title>t6b8 &middot; Una tormenta de viento amenaza con borrar el hotel.</title><rect x="629.5" y="12247" width="166" height="32" rx="7"/><text x="712.5" y="12268">t6b8</text></g>
+<g id="t6c1" class="decision"><title>t6c1 &middot; Despiertas. Carmela está a tu lado, agotada. [[carmela_separada:Todo lo que pasó entre ustedes pesa en el aire.]]</title><rect x="532.0" y="12322" width="166" height="32" rx="7"/><text x="615.0" y="12343">t6c1</text></g>
+<g id="t6c2" class="decision"><title>t6c2 &middot; Carmela te cuenta cómo fueron los días sin saber si despertarías.</title><rect x="434.5" y="12397" width="166" height="32" rx="7"/><text x="517.5" y="12418">t6c2</text></g>
+<g id="t6c3" class="decision"><title>t6c3 &middot; Silvio te pone al día: Phil Leotardo se mueve en la sombra.</title><rect x="629.5" y="12397" width="166" height="32" rx="7"/><text x="712.5" y="12418">t6c3</text></g>
+<g id="t6c4" class="decision"><title>t6c4 &middot; Carmela te pide que cambies, aunque sea un poco.</title><rect x="434.5" y="12472" width="166" height="32" rx="7"/><text x="517.5" y="12493">t6c4</text></g>
+<g id="t6c5" class="decision"><title>t6c5 &middot; Meadow te visita con una noticia: estudiará algo que no esperabas.</title><rect x="629.5" y="12472" width="166" height="32" rx="7"/><text x="712.5" y="12493">t6c5</text></g>
+<g id="t6c6" class="decision"><title>t6c6 &middot; Melfi te cuestiona: ¿cambiaste algo después de casi morir?</title><rect x="532.0" y="12547" width="166" height="32" rx="7"/><text x="615.0" y="12568">t6c6</text></g>
+<g id="t6c7" class="decision"><title>t6c7 &middot; Carmela mira la foto familiar sobre la repisa.</title><rect x="434.5" y="12622" width="166" height="32" rx="7"/><text x="517.5" y="12643">t6c7</text></g>
+<g id="t6c8" class="decision"><title>t6c8 &middot; A.J. aparece en la puerta con cara de cansancio y algo de tristeza.</title><rect x="629.5" y="12622" width="166" height="32" rx="7"/><text x="712.5" y="12643">t6c8</text></g>
+<g id="t6d1" class="decision"><title>t6d1 &middot; A.J. cae en una depresión profunda: apenas sale de su cuarto y casi no come.</title><rect x="532.0" y="12697" width="166" height="32" rx="7"/><text x="615.0" y="12718">t6d1</text></g>
+<g id="t6d2" class="decision"><title>t6d2 &middot; A.J. dice por primera vez que no ve sentido en nada.</title><rect x="434.5" y="12772" width="166" height="32" rx="7"/><text x="517.5" y="12793">t6d2</text></g>
+<g id="t6d3" class="decision"><title>t6d3 &middot; Carmela te reprocha tu dureza con el chico.</title><rect x="629.5" y="12772" width="166" height="32" rx="7"/><text x="712.5" y="12793">t6d3</text></g>
+<g id="t6d4" class="decision"><title>t6d4 &middot; A.J. se abre un poco más: sabe quién eres, y eso lo atormenta.</title><rect x="434.5" y="12847" width="166" height="32" rx="7"/><text x="517.5" y="12868">t6d4</text></g>
+<g id="t6d5" class="decision"><title>t6d5 &middot; Melfi sugiere que A.J. necesita ayuda profesional urgente.</title><rect x="629.5" y="12847" width="166" height="32" rx="7"/><text x="712.5" y="12868">t6d5</text></g>
+<g id="t6d6" class="decision"><title>t6d6 &middot; Una madrugada, A.J. tiene una crisis y debes llevarlo al hospital.</title><rect x="532.0" y="12922" width="166" height="32" rx="7"/><text x="615.0" y="12943">t6d6</text></g>
+<g id="t6d7" class="decision"><title>t6d7 &middot; Carmela y tú esperan noticias con el corazón en un puño.</title><rect x="434.5" y="12997" width="166" height="32" rx="7"/><text x="517.5" y="13018">t6d7</text></g>
+<g id="t6d8" class="decision"><title>t6d8 &middot; El hospital te recuerda cuánto pesa tu apellido en tus hijos.</title><rect x="629.5" y="12997" width="166" height="32" rx="7"/><text x="712.5" y="13018">t6d8</text></g>
+<g id="t6e1" class="decision"><title>t6e1 &middot; Phil Leotardo, jefe de Nueva York, te cita en un restaurante. Está decidido a cobrar viejas cuentas. [[tonyb_muerto:Aún no perdona la muerte de su primo político.]]</title><rect x="532.0" y="13072" width="166" height="32" rx="7"/><text x="615.0" y="13093">t6e1</text></g>
+<g id="t6e2" class="decision"><title>t6e2 &middot; Phil te exige una compensación enorme por el pasado.</title><rect x="434.5" y="13147" width="166" height="32" rx="7"/><text x="517.5" y="13168">t6e2</text></g>
+<g id="t6e3" class="decision"><title>t6e3 &middot; Phil te trata con aire de superioridad.</title><rect x="629.5" y="13147" width="166" height="32" rx="7"/><text x="712.5" y="13168">t6e3</text></g>
+<g id="t6e4" class="decision"><title>t6e4 &middot; Silvio te mira: pagar mucho dinero no será bien visto por tus hombres.</title><rect x="434.5" y="13222" width="166" height="32" rx="7"/><text x="517.5" y="13243">t6e4</text></g>
+<g id="t6e5" class="decision"><title>t6e5 &middot; Paulie sugiere atacar antes de que Phil lo haga.</title><rect x="629.5" y="13222" width="166" height="32" rx="7"/><text x="712.5" y="13243">t6e5</text></g>
+<g id="t6e6" class="decision"><title>t6e6 &middot; Christopher ofrece un plan arriesgado para ganarte el favor de tus hombres. [[chris_resentido:Su rencor se nota.]]</title><rect x="532.0" y="13297" width="166" height="32" rx="7"/><text x="615.0" y="13318">t6e6</text></g>
+<g id="t6e7" class="decision"><title>t6e7 &middot; Tienes que decidir cómo cerrar el conflicto.</title><rect x="434.5" y="13372" width="166" height="32" rx="7"/><text x="517.5" y="13393">t6e7</text></g>
+<g id="t6e8" class="decision"><title>t6e8 &middot; Los hombres esperan órdenes y la ciudad contiene el aliento.</title><rect x="629.5" y="13372" width="166" height="32" rx="7"/><text x="712.5" y="13393">t6e8</text></g>
+<g id="ea1" class="decision"><title>ea1 &middot; [[phil_guerra:La guerra con Nueva York está en marcha. ]][[!phil_guerra:La tregua es frágil como el cristal. ]]Un mensajero trae noticias: Phil se mueve.</title><rect x="532.0" y="13447" width="166" height="32" rx="7"/><text x="615.0" y="13468">ea1</text></g>
+<g id="ea2" class="decision"><title>ea2 &middot; Silvio ofrece protección y vigilancia las 24 horas.</title><rect x="434.5" y="13522" width="166" height="32" rx="7"/><text x="517.5" y="13543">ea2</text></g>
+<g id="ea3" class="decision"><title>ea3 &middot; Carmela te ruega que pienses en tu familia primero.</title><rect x="629.5" y="13522" width="166" height="32" rx="7"/><text x="712.5" y="13543">ea3</text></g>
+<g id="ea4" class="decision"><title>ea4 &middot; Paulie descubre un auto sospechoso frente a la casa.</title><rect x="434.5" y="13597" width="166" height="32" rx="7"/><text x="517.5" y="13618">ea4</text></g>
+<g id="ea5" class="decision"><title>ea5 &middot; Christopher te ofrece su vida si hace falta. [[chris_leal:Hablas en serio, y lo sabes.]]</title><rect x="629.5" y="13597" width="166" height="32" rx="7"/><text x="712.5" y="13618">ea5</text></g>
+<g id="ea6" class="decision"><title>ea6 &middot; Meadow te pide que le prometas que todo terminará pronto.</title><rect x="532.0" y="13672" width="166" height="32" rx="7"/><text x="615.0" y="13693">ea6</text></g>
+<g id="ea7" class="decision"><title>ea7 &middot; Melfi te dice que sus sesiones ya no pueden continuar: «no creo que esto te esté ayudando».</title><rect x="434.5" y="13747" width="166" height="32" rx="7"/><text x="517.5" y="13768">ea7</text></g>
+<g id="ea8" class="decision"><title>ea8 &middot; Los últimos días se sienten como una cuenta regresiva.</title><rect x="629.5" y="13747" width="166" height="32" rx="7"/><text x="712.5" y="13768">ea8</text></g>
+<g id="eb1" class="decision"><title>eb1 &middot; Una noche tranquila: entras a un restaurante pequeño de Nueva Jersey. Carmela y A.J. ya están en la mesa; Meadow llega tarde.</title><rect x="532.0" y="13822" width="166" height="32" rx="7"/><text x="615.0" y="13843">eb1</text></g>
+<g id="eb2" class="decision"><title>eb2 &middot; A.J. habla de su futuro; parece, por primera vez en años, esperanzado.</title><rect x="434.5" y="13897" width="166" height="32" rx="7"/><text x="517.5" y="13918">eb2</text></g>
+<g id="eb3" class="decision"><title>eb3 &middot; Carmela comenta que todo parece estar en calma.</title><rect x="629.5" y="13897" width="166" height="32" rx="7"/><text x="712.5" y="13918">eb3</text></g>
+<g id="eb4" class="decision"><title>eb4 &middot; Piden unos aros de cebolla para compartir.</title><rect x="434.5" y="13972" width="166" height="32" rx="7"/><text x="517.5" y="13993">eb4</text></g>
+<g id="eb5" class="decision"><title>eb5 &middot; Un hombre con chamarra entra y se sienta en la barra.</title><rect x="629.5" y="13972" width="166" height="32" rx="7"/><text x="712.5" y="13993">eb5</text></g>
+<g id="eb6" class="decision"><title>eb6 &middot; En la rocola suena una canción conocida.</title><rect x="532.0" y="14047" width="166" height="32" rx="7"/><text x="615.0" y="14068">eb6</text></g>
+<g id="eb7" class="decision"><title>eb7 &middot; La campanilla de la puerta suena otra vez. Alguien entra.</title><rect x="434.5" y="14122" width="166" height="32" rx="7"/><text x="517.5" y="14143">eb7</text></g>
+<g id="eb8" class="decision"><title>eb8 &middot; Meadow llega al fin y apenas puede estacionar el auto afuera. La campanilla suena de nuevo.</title><rect x="629.5" y="14122" width="166" height="32" rx="7"/><text x="712.5" y="14143">eb8</text></g>
+<g id="ez" class="check"><title>ez &middot; </title><rect x="532.0" y="14197" width="166" height="32" rx="7"/><text x="615.0" y="14218">ez</text></g>
+<g id="fin_negro" class="fin"><title>Corte a negro &middot; La campanilla suena. Alguien entra. Levantas la vista... y todo se apaga. Silencio absoluto. Nadie sabrá nunca qué le ocurrió a Tony Soprano: ¿siguió comiendo, murió, vivió una vida más? Tú, {apodo}, tampoco.</title><rect x="44.5" y="14272" width="166" height="32" rx="7"/><text x="127.5" y="14293">fin_negro</text></g>
+<g id="fin_prision" class="fin"><title>Tras las rejas &middot; Tanta presión del FBI termina por alcanzarte. Una madrugada, agentes federales rodean tu casa. Los cargos son numerosos y las pruebas, sólidas. Tu imperio se derrumba y empiezas a cumplir condena.</title><rect x="239.5" y="14272" width="166" height="32" rx="7"/><text x="322.5" y="14293">fin_prision</text></g>
+<g id="fin_testigo" class="fin"><title>El testigo &middot; Entregaste información al FBI para acabar con Phil. Tu nombre cambia, tu casa también. Estás vivo y a salvo, pero para la mafia eres un traidor y para ti mismo, un desconocido.</title><rect x="434.5" y="14272" width="166" height="32" rx="7"/><text x="517.5" y="14293">fin_testigo</text></g>
+<g id="fin_redencion" class="fin"><title>El intento de cambiar &middot; La terapia, la familia y la fe en el cambio te devuelven algo de paz. No eres un santo ni lo serás, pero por primera vez eliges ser mejor padre y esposo. Quizá esto sea lo más cerca que se puede estar de una redención.</title><rect x="629.5" y="14272" width="166" height="32" rx="7"/><text x="712.5" y="14293">fin_redencion</text></g>
+<g id="fin_rey" class="fin"><title>El rey de Nueva Jersey &middot; Tienes el dinero, el respeto y a todo el estado a tus pies. Pero tu casa está vacía y la cena de domingo, silenciosa. Ganaste el imperio y perdiste todo lo demás.</title><rect x="824.5" y="14272" width="166" height="32" rx="7"/><text x="907.5" y="14293">fin_rey</text></g>
+<g id="fin_muerte" class="fin"><title>Un mensaje de Nueva York &middot; Sin respeto y sin acuerdos, tu círculo se desmorona. Una noche, en un estacionamiento, aparece alguien con una gorra. El último mensaje de Phil Leotardo llega con un solo disparo.</title><rect x="1019.5" y="14272" width="166" height="32" rx="7"/><text x="1102.5" y="14293">fin_muerte</text></g>
+<g id="fin_abandono" class="fin"><title>La casa vacía &middot; Carmela y los niños empacan y se van. Ya no hay excusas ni promesas que valgan. Te quedas con todo el dinero... y con un silencio que retumba en cada habitación.</title><rect x="337.0" y="14347" width="166" height="32" rx="7"/><text x="420.0" y="14368">fin_abandono</text></g>
+<g id="fin_traicion" class="fin"><title>La traición &middot; Sin respeto, tu gente se rebela. Una noche, en el Bing, nadie levanta el vaso por ti. Paulie, Silvio y los demás ya han elegido otro jefe. Tu reinado terminó.</title><rect x="532.0" y="14347" width="166" height="32" rx="7"/><text x="615.0" y="14368">fin_traicion</text></g>
+<g id="fin_colapso" class="fin"><title>El colapso &middot; Los ataques de pánico se vuelven insoportables. Dejas de dormir, de comer y de decidir. Melfi te recomienda internarte. Hay cosas que ni el dinero ni el miedo pueden arreglar.</title><rect x="727.0" y="14347" width="166" height="32" rx="7"/><text x="810.0" y="14368">fin_colapso</text></g>
+</svg><script>
+function ir(id){
+  if (!id) return;
+  const n=document.getElementById(id);
+  document.getElementById('estado').textContent=n?.matches('g')?'':'Nodo no encontrado';
+  if(n?.matches('g')){location.hash=id;n.scrollIntoView({block:'center',inline:'center'});}
+}
+</script></html>

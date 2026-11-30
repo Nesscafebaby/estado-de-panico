@@ -1,0 +1,354 @@
+﻿LOS SOPRANO ? ESTADO DE P?NICO
+Demostraci?n de rutas y explicaci?n t?cnica
+
+Estas dos partidas se ejecutaron con el motor del juego sin cambiar el guion.
+Para reproducirlas, inicia una partida y pulsa en orden el n?mero indicado
+en cada paso. Espera a que aparezcan las opciones antes de elegir.
+
+Primera bifurcaci?n entre las dos partidas:
+Ruta A: pa1, opci?n 1 (Verlos irse y respirar hondo) ? pa2.
+Ruta B: pa1, opci?n 2 (Entrar a la casa y servirte café sin pensar) ? pa3.
+
+Estructuras de programaci?n
+? Estado (juego.py, clase Estado): diccionario de medidores, conjunto de
+  banderas y lista de nodos visitados. Motor consulta y actualiza estos datos.
+? Condicionales: cumple, aplicar_efectos y Motor.derrota_global eval?an
+  requisitos, aplican consecuencias y activan desenlaces por l?mites.
+? Selecci?n m?ltiple: Juego.tecla usa match-case para los controles.
+? Funciones y clases: cargar_historia interpreta el guion, Motor controla
+  la partida y Juego presenta la interfaz de Tkinter.
+? Ciclos: pedir_apodo usa while para repetir la validaci?n y mostrar_botones
+  usa for para crear una opci?n visible por bot?n.
+? Validaci?n: en un men? de una opci?n, x, 0 y 9 muestran un aviso. La ruta
+  permanece en el mismo nodo hasta que se elige una opci?n v?lida.
+
+Mapa: abre diagrama_completo.html en tu navegador.
+Las flechas continuas se?alan opciones y las punteadas, transiciones
+autom?ticas. Los finales aparecen resaltados en rojo.
+
+RUTA A ? Corte a negro (fin_negro)
+Decisiones tomadas: 151
+Medidores finales: {'dinero': 20, 'respeto': 74, 'familia': 58, 'mente': 44, 'fbi': 17}
+
+La campanilla suena. Alguien entra. Levantas la vista... y todo se apaga. Silencio absoluto. Nadie sabrá nunca qué le ocurrió a Tony Soprano: ¿siguió comiendo, murió, vivió una vida más? Tú, Jefe, tampoco.
+
+Paso. Nodo | tecla | elecci?n | siguiente nodo
+1. intro | 1 | Continuar | intro2
+2. intro2 | 1 | Entrar a la casa de North Caldwell | pa1
+3. pa1 | 1 | Verlos irse y respirar hondo | pa2
+4. pa2 | 2 | Decirle que no pasa nada | pa5
+5. pa5 | 2 | Mandarlo a callar frente a todos | pa8
+6. pa8 | 2 | Guardar la tarjeta y decir que fue el calor | t1a1
+7. t1a1 | 2 | Decir que eres «empresario de residuos» | t1a3
+8. t1a3 | 2 | Amenazarla con sutileza | t1a6
+9. t1a6 | 2 | Mentirle | t1a8
+10. t1a8 | 1 | Mostrar mano dura con alguien | t1b1
+11. t1b1 | 1 | Disculparte y llevarle comida | t1b2
+12. t1b2 | 2 | Quedarte callado | t1b5
+13. t1b5 | 1 | Ir con tus hombres | t1b7
+14. t1b7 | 1 | Preguntarle de frente si trama algo | t1c1
+15. t1c1 | 2 | Regañarlo por actuar sin permiso | t1c3
+16. t1c3 | 1 | Calmarlo con un abrazo | t1c5
+17. t1c5 | 2 | Decirle que el negocio es el negocio | t1c8
+18. t1c8 | 1 | Pagarle para que se olvide | t1d1
+19. t1d1 | 1 | Decirle una verdad a medias | t1d2
+20. t1d2 | 2 | Cambiar de tema | t1d5
+21. t1d5 | 2 | Subirte al auto de prisa | t1d8
+22. t1d8 | 1 | Prometerte cambiar por ella | t1e1
+23. t1e1 | 2 | Dejar que Carmela se encargue | t1e3
+24. t1e3 | 2 | Decirle que el dinero paga todo | t1e6
+25. t1e6 | 2 | Hablar con él de lo que siente | t1e8
+26. t1e8 | 3 | Llevarlo y presentarle a tus hombres | t1f1
+27. t1f1 | 3 | Confrontarlo con lo que sabes | t1f4
+28. t1f4 | 1 | Salir por la cocina | t1f6
+29. t1f6 | 2 | Esconderte y esperar | t1f8
+30. t1f8 | 2 | Perdonarla y mantenerla cerca | t2a1
+31. t2a1 | 3 | Ofrecerle el negocio de la construcción | t2a4
+32. t2a4 | 2 | Negarte y mantener tu postura | t2a7
+33. t2a7 | 1 | Establecer reglas claras y firmes | t2b1
+34. t2b1 | 1 | Dejar que se quede unos días | t2b2
+35. t2b2 | 1 | Dejarle la casa de tu madre | t2b4
+36. t2b4 | 2 | Defender a tu hermana | t2b7
+37. t2b7 | 1 | Hablar de tu hermana en la terapia | t2c1
+38. t2c1 | 2 | Dejarlo pasar | t2c3
+39. t2c3 | 2 | Decirle que no invente | t2c6
+40. t2c6 | 1 | Revisar el local | t2c7
+41. t2c7 | 2 | Callártelo y guardar rencor | t2d1
+42. t2d1 | 1 | Organizar un funeral grande | t2d2
+43. t2d2 | 1 | Dar un discurso conmovedor | t2d4
+44. t2d4 | 1 | Llorar en privado | t2d6
+45. t2d6 | 1 | Admitir que no | t2d7
+46. t2d7 | 1 | Quedarte en silencio un rato largo | t2e1
+47. t2e1 | 2 | Fingir que no sabes nada | t2e3
+48. t2e3 | 1 | Provocarlo | t2e5
+49. t2e5 | 1 | Aceptar el plan | t2e7
+50. t2e7 | 2 | Actuar de inmediato | t2f1
+51. t2f1 | 2 | Esperar a que confiese solo | t2f3
+52. t2f3 | 1 | Mostrarle lo que sabes | t2f5
+53. t2f5 | 2 | Dejar que otro lo decida | t2f8
+54. t2f8 | 2 | Advertirle a Pussy que cuide sus pasos | t3a1
+55. t3a1 | 1 | Aceptar la sociedad | t3a2
+56. t3a2 | 2 | Dejarlo administrar el dinero | t3a5
+57. t3a5 | 1 | Dar la razón a Silvio | t3a7
+58. t3a7 | 2 | Rechazarlo con cortesía | t3b1
+59. t3b1 | 2 | Cortar la conversación | t3b3
+60. t3b3 | 1 | Pedirle perdón con flores | t3b5
+61. t3b5 | 2 | Dejarla sola | t3b8
+62. t3b8 | 2 | Cambiar de tema | t3c1
+63. t3c1 | 1 | Intervenir de inmediato | t3c2
+64. t3c2 | 2 | Calmarlo con palabras | t3c5
+65. t3c5 | 1 | Darle dinero y ayuda | t3c7
+66. t3c7 | 1 | Enfrentar a Ralph | t3d1
+67. t3d1 | 1 | Darle la bienvenida con calidez | t3d2
+68. t3d2 | 1 | Prometer ayudarlo | t3d4
+69. t3d4 | 2 | Prohibir que se acerque al negocio | t3d7
+70. t3d7 | 2 | Mantener tu postura | t3e1
+71. t3e1 | 1 | Agradecerle su ayuda | t3e2
+72. t3e2 | 1 | Observarlos con calma | t3e4
+73. t3e4 | 1 | Hablar con Furio | t3e6
+74. t3e6 | 1 | Escucharla en serio | t3e7
+75. t3e7 | 1 | Dejarlo ir | t3f1
+76. t3f1 | 1 | Negociar con calma | t3f2
+77. t3f2 | 2 | Rechazar con firmeza | t3f5
+78. t3f5 | 2 | Aceptar guardarlo para el futuro | t3f8
+79. t3f8 | 1 | Dejar que salga | t4a1
+80. t4a1 | 1 | Rogarle que se quede | t4a2
+81. t4a2 | 2 | Negarte rotundamente | t4a5
+82. t4a5 | 2 | Pedirle que se vaya a su cuarto | t4a8
+83. t4a8 | 2 | Dejar el vaso y volver a casa | t4b1
+84. t4b1 | 2 | Encender el televisor y dejarlo sonando | t4b3
+85. t4b3 | 2 | Dejarlo sonar | t4b6
+86. t4b6 | 1 | Darle dinero y escucharlo | t4b7
+87. t4b7 | 2 | Responder con rabia | t4c1
+88. t4c1 | 1 | Felicitarlo con sinceridad | t4c2
+89. t4c2 | 2 | Poner una excusa | t4c5
+90. t4c5 | 2 | Citar a Ralph | t4c8
+91. t4c8 | 1 | Darle tu apoyo | t4d1
+92. t4d1 | 1 | Ponerte de pie y mirarlo fijo | t4d2
+93. t4d2 | 1 | Golpearlo | t4d4
+94. t4d4 | 2 | Detenerte y dejarlo ir | t4d7
+95. t4d7 | 1 | Aceptar que te dejaste llevar por la ira | t4e1
+96. t4e1 | 1 | Aceptar la cita | t4e2
+97. t4e2 | 2 | Rechazarla con frialdad | t4e5
+98. t4e5 | 1 | Contener la rabia | t4e7
+99. t4e7 | 2 | Perdonarlo públicamente | t5a1
+100. t5a1 | 2 | Recibirlo con cautela | t5a3
+101. t5a3 | 1 | Aclararle que no es personal | t5a5
+102. t5a5 | 1 | Escucharlo | t5a7
+103. t5a7 | 1 | Poner a Paulie en su lugar | t5b1
+104. t5b1 | 1 | Rechazarlo con firmeza | t5b2
+105. t5b2 | 1 | Prestarle dinero | t5b4
+106. t5b4 | 1 | Insistir en que se mantenga limpio | t5b6
+107. t5b6 | 1 | Cubrir a tu primo | t5b7
+108. t5b7 | 1 | Ofrecer una compensación | t5c1
+109. t5c1 | 1 | Hablar con ella en privado | t5c2
+110. t5c2 | 1 | Preguntar con sutileza por sus llamadas | t5c4
+111. t5c4 | 2 | Seguir presionando | t5c7
+112. t5c7 | 1 | Responder con honestidad | t5d1
+113. t5d1 | 2 | Regañarlo duramente | t5d3
+114. t5d3 | 1 | Contenerlo con un abrazo | t5d5
+115. t5d5 | 1 | Reprender a Christopher | t5d7
+116. t5d7 | 1 | Beber | t5e1
+117. t5e1 | 1 | Hablar con ella cara a cara | t5e2
+118. t5e2 | 1 | Escucharla | t5e4
+119. t5e4 | 1 | Aceptar el trato | t5e6
+120. t5e6 | 2 | Mantenerte al margen | t5e8
+121. t5e8 | 1 | Ayudarla a desaparecer del estado | t5f1
+122. t5f1 | 1 | Citar a Tony B en el bosque | t5f2
+123. t5f2 | 1 | Hablarle con firmeza pero sin amenazas | t5f4
+124. t5f4 | 2 | Insistir en que debe pagar | t5f7
+125. t5f7 | 1 | Entregarlo a la policía de forma anónima | t6a1
+126. t6a1 | 2 | Ir directo al grano | t6a3
+127. t6a3 | 1 | Calmarlo | t6a5
+128. t6a5 | 1 | Quedarte solo un poco más | t6a7
+129. t6a7 | 1 | Intentar quitarle el arma | t6b1
+130. t6b1 | 2 | Buscar a tu familia | t6b3
+131. t6b3 | 2 | Colgar | t6b6
+132. t6b6 | 2 | Entrar a una casa cerrada | t6b8
+133. t6b8 | 1 | Cubrirte y esperar | t6c1
+134. t6c1 | 1 | Pedirle perdón | t6c2
+135. t6c2 | 2 | Decirle que ya pasó | t6c5
+136. t6c5 | 1 | Apoyarla con cariño | t6c7
+137. t6c7 | 1 | Sentarte a su lado en silencio | t6d1
+138. t6d1 | 2 | Exigirle que reaccione | t6d3
+139. t6d3 | 1 | Reconocer tu error | t6d5
+140. t6d5 | 2 | Decir que él puede solo | t6d8
+141. t6d8 | 2 | Culpar a otros en voz baja | t6e1
+142. t6e1 | 2 | Ir solo en señal de respeto | t6e3
+143. t6e3 | 1 | Mantener la compostura | t6e5
+144. t6e5 | 1 | Rechazar el ataque | t6e7
+145. t6e7 | 1 | Buscar una tregua duradera | ea1
+146. ea1 | 1 | Convocar a tus capos | ea2
+147. ea2 | 1 | Aceptarla | ea4
+148. ea4 | 2 | Esperar y observar | ea7
+149. ea7 | 2 | Discutir con ella | eb1
+150. eb1 | 1 | Sentarte mirando hacia la puerta | eb2
+151. eb2 | 2 | Distraerte vigilando la puerta | eb5
+152. eb5 | 1 | Observarlo sin disimulo | eb7
+153. eb7 | 1 | Levantar la vista | fin_negro
+
+RUTA B ? El testigo (fin_testigo)
+Decisiones tomadas: 156
+Medidores finales: {'dinero': 22, 'respeto': 48, 'familia': 87, 'mente': 39, 'fbi': 39}
+
+Entregaste información al FBI para acabar con Phil. Tu nombre cambia, tu casa también. Estás vivo y a salvo, pero para la mafia eres un traidor y para ti mismo, un desconocido.
+
+Paso. Nodo | tecla | elecci?n | siguiente nodo
+1. intro | 1 | Continuar | intro2
+2. intro2 | 1 | Entrar a la casa de North Caldwell | pa1
+3. pa1 | 2 | Entrar a la casa y servirte café sin pensar | pa3
+4. pa3 | 1 | Aceptar sin quejarte | pa5
+5. pa5 | 1 | Calmar a Paulie con dinero | pa7
+6. pa7 | 2 | Rechazar: un Soprano no va con loqueros | t1a1
+7. t1a1 | 1 | Contar lo de los patos y el desmayo | t1a2
+8. t1a2 | 1 | Hablar de Livia con rabia | t1a4
+9. t1a4 | 2 | Sonreír con cinismo | t1a7
+10. t1a7 | 2 | Responder: «tengo un problema de cabeza, ¿y qué?» | t1b1
+11. t1b1 | 1 | Disculparte y llevarle comida | t1b2
+12. t1b2 | 1 | Defender a Carmela | t1b4
+13. t1b4 | 1 | Consolarla | t1b6
+14. t1b6 | 2 | Ignorarlo | t1b8
+15. t1b8 | 2 | Negárselo | t1c1
+16. t1c1 | 1 | Felicitarlo frente a todos | t1c2
+17. t1c2 | 1 | Darle a Paulie una zona mejor | t1c4
+18. t1c4 | 1 | Investigar con discreción | t1c6
+19. t1c6 | 1 | Llevarlo a casa | t1c7
+20. t1c7 | 1 | Aceptarlo | t1d1
+21. t1d1 | 1 | Decirle una verdad a medias | t1d2
+22. t1d2 | 1 | Admitir que a veces sí | t1d4
+23. t1d4 | 1 | Dejar que Meadow se adelante y seguirlo | t1d6
+24. t1d6 | 2 | Solo vigilarlo y avisar a Silvio | t1d8
+25. t1d8 | 2 | Concentrarte solo en el negocio | t1e1
+26. t1e1 | 2 | Dejar que Carmela se encargue | t1e3
+27. t1e3 | 1 | Prometer cambiar | t1e5
+28. t1e5 | 1 | Acompañarla | t1e7
+29. t1e7 | 2 | Salir a atender una llamada de «trabajo» | t1f1
+30. t1f1 | 2 | Ir solo y confiar | t1f3
+31. t1f3 | 1 | Cambiar de mesa | t1f5
+32. t1f5 | 1 | Interrogarla | t1f7
+33. t1f7 | 2 | Negociar la paz con Junior | t2a1
+34. t2a1 | 3 | Ofrecerle el negocio de la construcción | t2a4
+35. t2a4 | 2 | Negarte y mantener tu postura | t2a7
+36. t2a7 | 2 | Alejarte de Richie y evitar problemas | t2b1
+37. t2b1 | 1 | Dejar que se quede unos días | t2b2
+38. t2b2 | 2 | Defender tu parte | t2b5
+39. t2b5 | 2 | Dejarlo correr | t2b8
+40. t2b8 | 1 | Pedirle perdón por tanto caos | t2c1
+41. t2c1 | 2 | Dejarlo pasar | t2c3
+42. t2c3 | 1 | Pedir a Silvio que lo vigile | t2c5
+43. t2c5 | 1 | Seguir ese auto | t2c7
+44. t2c7 | 1 | Hablarlo con Carmela | t2d1
+45. t2d1 | 2 | Hacer un funeral sobrio | t2d3
+46. t2d3 | 1 | Ceder | t2d5
+47. t2d5 | 2 | Decir que Livia era «complicada» | t2d8
+48. t2d8 | 2 | Pasar el día con A.J. | t2e1
+49. t2e1 | 1 | Pedir que averigüen quién | t2e2
+50. t2e2 | 1 | Ordenar vigilar a Pussy | t2e4
+51. t2e4 | 1 | Ponerle una trampa con datos falsos | t2e6
+52. t2e6 | 1 | Contárselo a Melfi | t2e7
+53. t2e7 | 1 | Esperar a tener pruebas | t2f1
+54. t2f1 | 1 | Encararlo con la verdad | t2f2
+55. t2f2 | 2 | Cortarlo en seco | t2f5
+56. t2f5 | 2 | Dejar que otro lo decida | t2f8
+57. t2f8 | 2 | Advertirle a Pussy que cuide sus pasos | t3a1
+58. t3a1 | 2 | Rechazar la oferta | t3a3
+59. t3a3 | 1 | Reconciliarte con él | t3a5
+60. t3a5 | 1 | Dar la razón a Silvio | t3a7
+61. t3a7 | 2 | Rechazarlo con cortesía | t3b1
+62. t3b1 | 2 | Cortar la conversación | t3b3
+63. t3b3 | 1 | Pedirle perdón con flores | t3b5
+64. t3b5 | 2 | Dejarla sola | t3b8
+65. t3b8 | 2 | Cambiar de tema | t3c1
+66. t3c1 | 1 | Intervenir de inmediato | t3c2
+67. t3c2 | 2 | Calmarlo con palabras | t3c5
+68. t3c5 | 1 | Darle dinero y ayuda | t3c7
+69. t3c7 | 1 | Enfrentar a Ralph | t3d1
+70. t3d1 | 1 | Darle la bienvenida con calidez | t3d2
+71. t3d2 | 1 | Prometer ayudarlo | t3d4
+72. t3d4 | 1 | Dejar que Christopher lo guíe | t3d6
+73. t3d6 | 1 | Sacarlo a la fuerza | t3d7
+74. t3d7 | 2 | Mantener tu postura | t3e1
+75. t3e1 | 2 | Mantenerlo a distancia de tu casa | t3e3
+76. t3e3 | 1 | Disculparte | t3e5
+77. t3e5 | 1 | Aceptar su disculpa | t3e7
+78. t3e7 | 2 | Presionarlo para que se quede | t3f1
+79. t3f1 | 1 | Negociar con calma | t3f2
+80. t3f2 | 1 | Aceptar el trato | t3f4
+81. t3f4 | 2 | Ignorarlo | t3f7
+82. t3f7 | 2 | Dormir en el sofá | t4a1
+83. t4a1 | 1 | Rogarle que se quede | t4a2
+84. t4a2 | 2 | Negarte rotundamente | t4a5
+85. t4a5 | 2 | Pedirle que se vaya a su cuarto | t4a8
+86. t4a8 | 1 | Beber hasta la madrugada | t4b1
+87. t4b1 | 1 | Salir a caminar para despejarte | t4b2
+88. t4b2 | 2 | Aceptar su invitación a tomar algo | t4b5
+89. t4b5 | 2 | Aparecer en su puerta con un ramo | t4b8
+90. t4b8 | 1 | Ponerte al día con el negocio | t4c1
+91. t4c1 | 1 | Felicitarlo con sinceridad | t4c2
+92. t4c2 | 1 | Ir con él | t4c4
+93. t4c4 | 2 | Pedirle que lo venda | t4c7
+94. t4c7 | 1 | Fingir sorpresa y pésame | t4d1
+95. t4d1 | 1 | Ponerte de pie y mirarlo fijo | t4d2
+96. t4d2 | 1 | Golpearlo | t4d4
+97. t4d4 | 1 | Seguir golpeándolo | t4d6
+98. t4d6 | 2 | Salir en silencio | t4d8
+99. t4d8 | 2 | Decirle que no es asunto suyo | t4e1
+100. t4e1 | 1 | Aceptar la cita | t4e2
+101. t4e2 | 2 | Rechazarla con frialdad | t4e5
+102. t4e5 | 2 | Dejarla salir | t4e8
+103. t4e8 | 2 | Dejar que tu rabia decida | t5a1
+104. t5a1 | 1 | Recibirlo como a un hermano | t5a2
+105. t5a2 | 1 | Ofrecerle un trabajo legal | t5a4
+106. t5a4 | 1 | Ayudarlo a instalarse | t5a6
+107. t5a6 | 1 | Prometer que no | t5a7
+108. t5a7 | 1 | Poner a Paulie en su lugar | t5b1
+109. t5b1 | 1 | Rechazarlo con firmeza | t5b2
+110. t5b2 | 2 | Decirle que se adapte | t5b5
+111. t5b5 | 2 | Dejarlo pasar | t5b8
+112. t5b8 | 2 | Desafiarlo con la mirada | t5c1
+113. t5c1 | 1 | Hablar con ella en privado | t5c2
+114. t5c2 | 2 | Dejar que se vaya | t5c5
+115. t5c5 | 1 | Escuchar la oferta con atención | t5c7
+116. t5c7 | 2 | Responder con evasivas | t5d1
+117. t5d1 | 1 | Llevarlo a rehabilitación | t5d2
+118. t5d2 | 1 | Aceptar la condición | t5d4
+119. t5d4 | 2 | Dejarla en paz | t5d7
+120. t5d7 | 1 | Beber | t5g1
+121. t5g1 | 1 | Alentarlo con sinceridad | t5g2
+122. t5g2 | 1 | Financiarlo | t5g4
+123. t5g4 | 1 | Pedirle a Paulie que lo cuide | t5g6
+124. t5g6 | 1 | Llevarlo a rehabilitación | t5g7
+125. t5g7 | 2 | Pedirle que no se meta | t5f1
+126. t5f1 | 2 | Mandar a otro a hablar con él | t5f3
+127. t5f3 | 1 | Perseguirlo | t5f5
+128. t5f5 | 2 | Sacar tu arma | t5f8
+129. t5f8 | 1 | Bajar el arma y dejarlo ir | t6a1
+130. t6a1 | 1 | Hablarle con paciencia | t6a2
+131. t6a2 | 1 | Seguirle la corriente | t6a4
+132. t6a4 | 1 | Despedirte con cariño | t6a6
+133. t6a6 | 2 | Sostenerle la mirada | t6a8
+134. t6a8 | 1 | Gritar pidiendo auxilio | t6b1
+135. t6b1 | 2 | Buscar a tu familia | t6b3
+136. t6b3 | 2 | Colgar | t6b6
+137. t6b6 | 2 | Entrar a una casa cerrada | t6b8
+138. t6b8 | 3 | Admitir que eres Tony y pedir volver | t6c1
+139. t6c1 | 2 | Preguntar por el negocio | t6c3
+140. t6c3 | 2 | Decirle que lo dejarás para después | t6c6
+141. t6c6 | 1 | Admitir que no lo sabes | t6c7
+142. t6c7 | 1 | Sentarte a su lado en silencio | t6d1
+143. t6d1 | 1 | Hablar con él con paciencia | t6d2
+144. t6d2 | 1 | Escucharlo sin interrumpir | t6d4
+145. t6d4 | 2 | Evitar el tema | t6d7
+146. t6d7 | 1 | Quedarte a su lado toda la noche | t6e1
+147. t6e1 | 2 | Ir solo en señal de respeto | t6e3
+148. t6e3 | 1 | Mantener la compostura | t6e5
+149. t6e5 | 1 | Rechazar el ataque | t6e7
+150. t6e7 | 3 | Entregarle información al FBI para acabar con Phil | ea1
+151. ea1 | 1 | Convocar a tus capos | ea2
+152. ea2 | 1 | Aceptarla | ea4
+153. ea4 | 2 | Esperar y observar | ea7
+154. ea7 | 2 | Discutir con ella | eb1
+155. eb1 | 2 | Sentarte cómodo, de espaldas al resto | eb3
+156. eb3 | 1 | Creerle | eb5
+157. eb5 | 1 | Observarlo sin disimulo | eb7
+158. eb7 | 1 | Levantar la vista | fin_testigo
